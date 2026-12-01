@@ -1,6 +1,6 @@
 {
   "provider": "EODHD",
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-12-01",
   "quotes": [
     {
       "symbol": "AGUAS-A",
@@ -25,8 +25,8 @@
     },
     {
       "symbol": "BCI",
-      "close": 62166.0,
-      "date": "2026-11-27",
+      "close": 63778.0,
+      "date": "2026-11-30",
       "currency": "CLP",
       "source": "EODHD"
     },
@@ -39,8 +39,8 @@
     },
     {
       "symbol": "BSANTANDER",
-      "close": 82.97,
-      "date": "2026-11-27",
+      "close": 83.0,
+      "date": "2026-11-30",
       "currency": "CLP",
       "source": "EODHD"
     },
@@ -60,8 +60,8 @@
     },
     {
       "symbol": "CENCOMALLS",
-      "close": 2210.2,
-      "date": "2026-11-27",
+      "close": 2140.0,
+      "date": "2026-11-30",
       "currency": "CLP",
       "source": "EODHD"
     },
@@ -74,15 +74,15 @@
     },
     {
       "symbol": "CFINRENTAS",
-      "close": 2149.501,
-      "date": "2026-11-27",
+      "close": 2133.498,
+      "date": "2026-11-30",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "CFMITNIPSA",
-      "close": 4939.2002,
-      "date": "2026-11-27",
+      "close": 4984.2998,
+      "date": "2026-11-30",
       "currency": "CLP",
       "source": "EODHD"
     },
@@ -158,8 +158,8 @@
     },
     {
       "symbol": "ITAUCL",
-      "close": 23336.0,
-      "date": "2026-11-27",
+      "close": 23750.0,
+      "date": "2026-11-30",
       "currency": "CLP",
       "source": "EODHD"
     },
@@ -172,8 +172,8 @@
     },
     {
       "symbol": "NTGCLGAS",
-      "close": 799.78,
-      "date": "2026-11-27",
+      "close": 810.96,
+      "date": "2026-11-30",
       "currency": "CLP",
       "source": "EODHD"
     },
