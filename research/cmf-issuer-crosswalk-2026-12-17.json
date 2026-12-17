@@ -9,7 +9,18 @@
       "rut": "96.874.030-K",
       "cmfVigente": true,
       "series": null,
-      "tradable": null
+      "tradable": null,
+      "historicalMarketEvidence": {
+        "symbol": "ABC",
+        "close": 11,
+        "volume": 4686079,
+        "currency": "CLP",
+        "date": "2026-05-20",
+        "condition": "T",
+        "source": "https://cibe.bolsadesantiago.com/Documentos/EstadisticasyPublicaciones/Boletines%20Burstiles/ibd200526.pdf#page=4",
+        "consulted": "2026-12-17",
+        "currentTradingEligibility": null
+      }
     },
     {
       "candidate": "ENELGXCH",
@@ -17,7 +28,18 @@
       "rut": "91.081.000-6",
       "cmfVigente": true,
       "series": null,
-      "tradable": null
+      "tradable": null,
+      "historicalMarketEvidence": {
+        "symbol": "ENELGXCH",
+        "close": 518.06,
+        "volume": 1130054,
+        "currency": "CLP",
+        "date": "2026-05-20",
+        "condition": "T",
+        "source": "https://cibe.bolsadesantiago.com/Documentos/EstadisticasyPublicaciones/Boletines%20Burstiles/ibd200526.pdf#page=5",
+        "consulted": "2026-12-17",
+        "currentTradingEligibility": null
+      }
     },
     {
       "candidate": "ECL",
@@ -25,7 +47,18 @@
       "rut": "88.006.900-4",
       "cmfVigente": true,
       "series": null,
-      "tradable": null
+      "tradable": null,
+      "historicalMarketEvidence": {
+        "symbol": "ECL",
+        "close": 1790,
+        "volume": 1770581,
+        "currency": "CLP",
+        "date": "2026-05-20",
+        "condition": "T",
+        "source": "https://cibe.bolsadesantiago.com/Documentos/EstadisticasyPublicaciones/Boletines%20Burstiles/ibd200526.pdf#page=5",
+        "consulted": "2026-12-17",
+        "currentTradingEligibility": null
+      }
     },
     {
       "candidate": "ANDINA",
@@ -61,7 +94,18 @@
       "rut": "96.556.310-5",
       "cmfVigente": true,
       "series": null,
-      "tradable": null
+      "tradable": null,
+      "historicalMarketEvidence": {
+        "symbol": "ANTARCHILE",
+        "close": 8800,
+        "volume": 359531,
+        "currency": "CLP",
+        "date": "2026-05-20",
+        "condition": "T",
+        "source": "https://cibe.bolsadesantiago.com/Documentos/EstadisticasyPublicaciones/Boletines%20Burstiles/ibd200526.pdf#page=4",
+        "consulted": "2026-12-17",
+        "currentTradingEligibility": null
+      }
     },
     {
       "candidate": "CGE",
@@ -101,7 +145,18 @@
       "rut": "96.529.340-K",
       "cmfVigente": true,
       "series": null,
-      "tradable": null
+      "tradable": null,
+      "historicalMarketEvidence": {
+        "symbol": "NORTEGRAN",
+        "close": 14.94,
+        "volume": 3588169,
+        "currency": "CLP",
+        "date": "2026-05-20",
+        "condition": "T",
+        "source": "https://cibe.bolsadesantiago.com/Documentos/EstadisticasyPublicaciones/Boletines%20Burstiles/ibd200526.pdf#page=5",
+        "consulted": "2026-12-17",
+        "currentTradingEligibility": null
+      }
     },
     {
       "candidate": "COLBUN",
@@ -109,7 +164,18 @@
       "rut": "96.505.760-9",
       "cmfVigente": true,
       "series": null,
-      "tradable": null
+      "tradable": null,
+      "historicalMarketEvidence": {
+        "symbol": "COLBUN",
+        "close": 131.45,
+        "volume": 3310639,
+        "currency": "CLP",
+        "date": "2026-05-20",
+        "condition": "T",
+        "source": "https://cibe.bolsadesantiago.com/Documentos/EstadisticasyPublicaciones/Boletines%20Burstiles/ibd200526.pdf#page=4",
+        "consulted": "2026-12-17",
+        "currentTradingEligibility": null
+      }
     },
     {
       "candidate": "EMBONOR",
@@ -153,7 +219,18 @@
       "rut": "90.310.000-1",
       "cmfVigente": true,
       "series": null,
-      "tradable": null
+      "tradable": null,
+      "historicalMarketEvidence": {
+        "symbol": "GASCO",
+        "close": 1496.3,
+        "volume": 30845,
+        "currency": "CLP",
+        "date": "2026-05-20",
+        "condition": "T",
+        "source": "https://cibe.bolsadesantiago.com/Documentos/EstadisticasyPublicaciones/Boletines%20Burstiles/ibd200526.pdf#page=5",
+        "consulted": "2026-12-17",
+        "currentTradingEligibility": null
+      }
     },
     {
       "candidate": "QUEMCHI",
@@ -169,7 +246,18 @@
       "rut": "91.705.000-7",
       "cmfVigente": true,
       "series": null,
-      "tradable": null
+      "tradable": null,
+      "historicalMarketEvidence": {
+        "symbol": "QUINENCO",
+        "close": 3970,
+        "volume": 353219,
+        "currency": "CLP",
+        "date": "2026-05-20",
+        "condition": "T",
+        "source": "https://cibe.bolsadesantiago.com/Documentos/EstadisticasyPublicaciones/Boletines%20Burstiles/ibd200526.pdf#page=6",
+        "consulted": "2026-12-17",
+        "currentTradingEligibility": null
+      }
     },
     {
       "candidate": "RIPLEY",
@@ -177,7 +265,18 @@
       "rut": "99.579.730-5",
       "cmfVigente": true,
       "series": null,
-      "tradable": null
+      "tradable": null,
+      "historicalMarketEvidence": {
+        "symbol": "RIPLEY",
+        "close": 376,
+        "volume": 4266922,
+        "currency": "CLP",
+        "date": "2026-05-20",
+        "condition": "T",
+        "source": "https://cibe.bolsadesantiago.com/Documentos/EstadisticasyPublicaciones/Boletines%20Burstiles/ibd200526.pdf#page=6",
+        "consulted": "2026-12-17",
+        "currentTradingEligibility": null
+      }
     },
     {
       "candidate": "MOLYMET",
@@ -193,7 +292,18 @@
       "rut": "96.602.640-5",
       "cmfVigente": true,
       "series": null,
-      "tradable": null
+      "tradable": null,
+      "historicalMarketEvidence": {
+        "symbol": "VENTANAS",
+        "close": 170,
+        "volume": 138872,
+        "currency": "CLP",
+        "date": "2026-05-20",
+        "condition": "T",
+        "source": "https://cibe.bolsadesantiago.com/Documentos/EstadisticasyPublicaciones/Boletines%20Burstiles/ibd200526.pdf#page=6",
+        "consulted": "2026-12-17",
+        "currentTradingEligibility": null
+      }
     },
     {
       "candidate": "CINTAC",
@@ -205,5 +315,6 @@
     }
   ],
   "validation": "All 20 RUT check digits and uniqueness validated; no series or trading status inferred.",
-  "seriesValidation": "2026-12-17: four distinct historical symbols and positive published closing prices; no current trading eligibility inferred; historical closes must not feed current yield."
+  "seriesValidation": "2026-12-17: four distinct historical symbols and positive published closing prices; no current trading eligibility inferred; historical closes must not feed current yield.",
+  "marketEvidenceValidation": "2026-12-17: ten unique historical symbols, positive closes and integer positive volumes; condition T as published. Candidate association is not independent RUT-to-series verification. Exclude from current yield."
 }
