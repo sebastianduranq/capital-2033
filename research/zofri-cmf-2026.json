@@ -1,0 +1,30 @@
+{
+  "asOf": "2026-12-17",
+  "symbol": "ZOFRI",
+  "currency": "CLP",
+  "exercise": 2025,
+  "approvedDistribution": 15965157398,
+  "payout": 0.8,
+  "events": [
+    {
+      "number": 73,
+      "date": "2026-05-22",
+      "amount": 36.19,
+      "type": "definitivo",
+      "status": "approved_not_settlement_verified"
+    },
+    {
+      "number": 74,
+      "date": "2026-11-27",
+      "amount": 36.19,
+      "type": "definitivo",
+      "status": "approved_not_settlement_verified"
+    }
+  ],
+  "source": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=027ec93d89756fe9b33a1d5b791abacbVFdwQmVVNXFRVEZOUkUxNVQxUnJlazFSUFQwPQ%3D%3D&secuencia=-1&t=1778789217",
+  "dateConflict": "Propuesta de marzo indicaba 29 de mayo; resumen de junta indica 22 de mayo. Fecha efectiva pendiente.",
+  "financialSource": "https://www.cmfchile.cl/cmf/estadisticas/Estadisticas-Otras-Entidades/Estados-Financieros-bajo-estandar-IFRS-de-Emisores-de-Valores-y-Otras-Entidades-en-TXT/",
+  "financialSourceUpdated": "2026-12-14",
+  "financialPeriod": "2026-09-30",
+  "financialImportStatus": "pending"
+}
