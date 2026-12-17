@@ -33,7 +33,27 @@
       "rut": "91.144.000-8",
       "cmfVigente": true,
       "series": null,
-      "tradable": null
+      "tradable": null,
+      "seriesEvidence": [
+        {
+          "series": "A",
+          "symbol": "ANDINA-A",
+          "close": 3550,
+          "currency": "CLP",
+          "date": "2026-05-20",
+          "tradable": null
+        },
+        {
+          "series": "B",
+          "symbol": "ANDINA-B",
+          "close": 4321.2,
+          "currency": "CLP",
+          "date": "2026-05-20",
+          "tradable": null
+        }
+      ],
+      "seriesSource": "https://cibe.bolsadesantiago.com/Documentos/EstadisticasyPublicaciones/Boletines%20Burstiles/ibd200526.pdf#page=7",
+      "seriesConfirmationSource": "https://cibe.bolsadesantiago.com/Documentos/Noticias/Novedades/Ex%20dividendo%2020230821.pdf#page=1"
     },
     {
       "candidate": "ANTARCHILE",
@@ -97,7 +117,27 @@
       "rut": "93.281.000-K",
       "cmfVigente": true,
       "series": null,
-      "tradable": null
+      "tradable": null,
+      "seriesEvidence": [
+        {
+          "series": "A",
+          "symbol": "EMBONOR-A",
+          "close": 1330,
+          "currency": "CLP",
+          "date": "2026-05-20",
+          "tradable": null
+        },
+        {
+          "series": "B",
+          "symbol": "EMBONOR-B",
+          "close": 1655,
+          "currency": "CLP",
+          "date": "2026-05-20",
+          "tradable": null
+        }
+      ],
+      "seriesSource": "https://cibe.bolsadesantiago.com/Documentos/EstadisticasyPublicaciones/Boletines%20Burstiles/ibd200526.pdf#page=7",
+      "seriesConfirmationSource": "https://cibe.bolsadesantiago.com/Documentos/Noticias/Novedades/Ex%20dividendo%2020230821.pdf#page=1"
     },
     {
       "candidate": "LIPIGAS",
@@ -164,5 +204,6 @@
       "tradable": null
     }
   ],
-  "validation": "All 20 RUT check digits and uniqueness validated; no series or trading status inferred."
+  "validation": "All 20 RUT check digits and uniqueness validated; no series or trading status inferred.",
+  "seriesValidation": "2026-12-17: four distinct historical symbols and positive published closing prices; no current trading eligibility inferred; historical closes must not feed current yield."
 }
