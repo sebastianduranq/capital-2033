@@ -1,144 +1,144 @@
 {
   "provider": "EODHD",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "quotes": [
     {
       "symbol": "AGUAS-A",
       "close": 324.5,
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "ALMENDRAL",
-      "close": 41.99,
-      "date": "2026-12-15",
+      "close": 43.0,
+      "date": "2026-12-16",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "ANDINA-B",
-      "close": 4812.0,
-      "date": "2026-12-15",
+      "close": 4819.0,
+      "date": "2026-12-16",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "BCI",
-      "close": 59350.0,
-      "date": "2026-12-15",
+      "close": 58634.0,
+      "date": "2026-12-16",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "BICE",
-      "close": 420.84,
-      "date": "2026-12-15",
+      "close": 419.86,
+      "date": "2026-12-16",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "BSANTANDER",
-      "close": 78.7,
-      "date": "2026-12-15",
+      "close": 77.65,
+      "date": "2026-12-16",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "CAP",
-      "close": 3504.0,
-      "date": "2026-12-15",
+      "close": 3520.0,
+      "date": "2026-12-16",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "CCU",
-      "close": 4851.0,
-      "date": "2026-12-15",
+      "close": 4920.0,
+      "date": "2026-12-16",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "CENCOMALLS",
-      "close": 2181.7,
-      "date": "2026-12-15",
+      "close": 2162.3999,
+      "date": "2026-12-16",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "CENCOSUD",
-      "close": 1700.0,
-      "date": "2026-12-15",
+      "close": 1680.1,
+      "date": "2026-12-16",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "CFINRENTAS",
-      "close": 2027.634,
-      "date": "2026-12-15",
+      "close": 2021.913,
+      "date": "2026-12-16",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "CFMITNIPSA",
-      "close": 4947.2002,
-      "date": "2026-12-15",
+      "close": 4880.0,
+      "date": "2026-12-16",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "CHILE",
       "close": 190.0,
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "CMPC",
-      "close": 937.0,
-      "date": "2026-12-15",
+      "close": 923.0,
+      "date": "2026-12-16",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "COLBUN",
-      "close": 152.2,
-      "date": "2026-12-15",
+      "close": 149.85,
+      "date": "2026-12-16",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "CONCHATORO",
-      "close": 890.0,
-      "date": "2026-12-15",
+      "close": 892.5,
+      "date": "2026-12-16",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "COPEC",
-      "close": 6518.0,
-      "date": "2026-12-15",
+      "close": 6375.0,
+      "date": "2026-12-16",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "ENELAM",
-      "close": 78.4,
-      "date": "2026-12-15",
+      "close": 79.5,
+      "date": "2026-12-16",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "ENELCHILE",
-      "close": 86.8,
-      "date": "2026-12-15",
+      "close": 85.0,
+      "date": "2026-12-16",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "ENELGXCH",
-      "close": 617.83,
-      "date": "2026-12-15",
+      "close": 618.0,
+      "date": "2026-12-16",
       "currency": "CLP",
       "source": "EODHD"
     },
