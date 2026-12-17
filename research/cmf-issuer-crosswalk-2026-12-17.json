@@ -82,7 +82,87 @@
       "cmfVigente": true,
       "series": null,
       "tradable": null
+    },
+    {
+      "candidate": "COLBUN",
+      "cmfLabel": "COLBUN",
+      "rut": "96.505.760-9",
+      "cmfVigente": true,
+      "series": null,
+      "tradable": null
+    },
+    {
+      "candidate": "EMBONOR",
+      "cmfLabel": "EMBONOR",
+      "rut": "93.281.000-K",
+      "cmfVigente": true,
+      "series": null,
+      "tradable": null
+    },
+    {
+      "candidate": "LIPIGAS",
+      "cmfLabel": "EMPRESAS LIPIGAS S.A.",
+      "rut": "96.928.510-K",
+      "cmfVigente": true,
+      "series": null,
+      "tradable": null
+    },
+    {
+      "candidate": "GASCO",
+      "cmfLabel": "GASCO",
+      "rut": "90.310.000-1",
+      "cmfVigente": true,
+      "series": null,
+      "tradable": null
+    },
+    {
+      "candidate": "QUEMCHI",
+      "cmfLabel": "QUEMCHI",
+      "rut": "96.640.360-8",
+      "cmfVigente": true,
+      "series": null,
+      "tradable": null
+    },
+    {
+      "candidate": "QUIÑENCO",
+      "cmfLabel": "QUIÑENCO",
+      "rut": "91.705.000-7",
+      "cmfVigente": true,
+      "series": null,
+      "tradable": null
+    },
+    {
+      "candidate": "RIPLEY",
+      "cmfLabel": "RIPLEY",
+      "rut": "99.579.730-5",
+      "cmfVigente": true,
+      "series": null,
+      "tradable": null
+    },
+    {
+      "candidate": "MOLYMET",
+      "cmfLabel": "MOLYMET",
+      "rut": "93.628.000-5",
+      "cmfVigente": true,
+      "series": null,
+      "tradable": null
+    },
+    {
+      "candidate": "VENTANAS",
+      "cmfLabel": "VENTANAS",
+      "rut": "96.602.640-5",
+      "cmfVigente": true,
+      "series": null,
+      "tradable": null
+    },
+    {
+      "candidate": "CINTAC",
+      "cmfLabel": "CINTAC",
+      "rut": "92.544.000-0",
+      "cmfVigente": true,
+      "series": null,
+      "tradable": null
     }
   ],
-  "validation": "All RUT check digits and uniqueness validated; no series or trading status inferred."
+  "validation": "All 20 RUT check digits and uniqueness validated; no series or trading status inferred."
 }
