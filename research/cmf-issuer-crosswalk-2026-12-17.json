@@ -1,0 +1,88 @@
+{
+  "consulted": "2026-12-17",
+  "source": "https://www.cmfchile.cl/institucional/estadisticas/acc_dividendos_cartera_embed.php?lang=es",
+  "scope": "Partial issuer identity crosswalk; candidate labels are not verified current exchange symbols. CMF vigencia is not trading eligibility. Never merge different RUTs or infer share series.",
+  "rows": [
+    {
+      "candidate": "ABC",
+      "cmfLabel": "LA POLAR",
+      "rut": "96.874.030-K",
+      "cmfVigente": true,
+      "series": null,
+      "tradable": null
+    },
+    {
+      "candidate": "ENELGXCH",
+      "cmfLabel": "ENDESA",
+      "rut": "91.081.000-6",
+      "cmfVigente": true,
+      "series": null,
+      "tradable": null
+    },
+    {
+      "candidate": "ECL",
+      "cmfLabel": "EDELNOR",
+      "rut": "88.006.900-4",
+      "cmfVigente": true,
+      "series": null,
+      "tradable": null
+    },
+    {
+      "candidate": "ANDINA",
+      "cmfLabel": "ANDINA",
+      "rut": "91.144.000-8",
+      "cmfVigente": true,
+      "series": null,
+      "tradable": null
+    },
+    {
+      "candidate": "ANTARCHILE",
+      "cmfLabel": "ANTARCHILE",
+      "rut": "96.556.310-5",
+      "cmfVigente": true,
+      "series": null,
+      "tradable": null
+    },
+    {
+      "candidate": "CGE",
+      "cmfLabel": "CGE",
+      "rut": "90.042.000-5",
+      "cmfVigente": false,
+      "series": null,
+      "tradable": null
+    },
+    {
+      "candidate": "CGE",
+      "cmfLabel": "COMPAÑIA GENERAL DE ELECTRICIDAD S.A.",
+      "rut": "76.411.321-7",
+      "cmfVigente": true,
+      "series": null,
+      "tradable": null
+    },
+    {
+      "candidate": "ESSBIO",
+      "cmfLabel": "ESSBIO",
+      "rut": "96.579.330-5",
+      "cmfVigente": false,
+      "series": null,
+      "tradable": null
+    },
+    {
+      "candidate": "CALICHERA",
+      "cmfLabel": "CALICHERA",
+      "rut": "96.511.530-7",
+      "cmfVigente": false,
+      "series": null,
+      "tradable": null
+    },
+    {
+      "candidate": "NORTE GRANDE",
+      "cmfLabel": "NORTEGRAN",
+      "rut": "96.529.340-K",
+      "cmfVigente": true,
+      "series": null,
+      "tradable": null
+    }
+  ],
+  "validation": "All RUT check digits and uniqueness validated; no series or trading status inferred."
+}
