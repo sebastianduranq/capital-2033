@@ -1,0 +1,71 @@
+{
+  "consulted": "2026-12-18",
+  "scope": "Partial approved dividend events; not a complete annual series; no payment confirmation; do not merge or feed ranking until reconciled. Lipigas definitive total 555 includes 437 already distributed in 2025; only residual 118 recorded here.",
+  "rows": [
+    {
+      "symbol": "LIPIGAS",
+      "rut": "96.928.510-K",
+      "series": null,
+      "paymentDate": "2026-03-31",
+      "amount": 95,
+      "earningsYear": 2026,
+      "type": "provisorio",
+      "announcementDate": "2026-03-04",
+      "source": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=43e984b93392e373dd1438c2ec88146bVFdwQmVVNXFRWHBOUkVVeFRXcHJlRTFCUFQwPQ%3D%3D&secuencia=-1&t=1772663701#page=1",
+      "currency": "CLP",
+      "status": "approved_not_payment_verified"
+    },
+    {
+      "symbol": "LIPIGAS",
+      "rut": "96.928.510-K",
+      "series": null,
+      "paymentDate": "2026-06-22",
+      "amount": 95,
+      "earningsYear": 2026,
+      "type": "provisorio",
+      "announcementDate": "2026-05-27",
+      "source": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=1968cd1227641577cdc2440a6a617e47VFdwQmVVNXFRVEZOUkUweFRsUkZNMDVuUFQwPQ%3D%3D&secuencia=-1&t=1779939002#page=1",
+      "currency": "CLP",
+      "status": "approved_not_payment_verified"
+    },
+    {
+      "symbol": "LIPIGAS",
+      "rut": "96.928.510-K",
+      "series": null,
+      "paymentDate": "2026-05-07",
+      "amount": 118,
+      "earningsYear": 2025,
+      "type": "saldo definitivo",
+      "announcementDate": null,
+      "source": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=006bc97ce5b7381a993f65bdd49a21f2VFdwQmVVNXFRVEZOUkUxNFRsUkpOVTFSUFQwPQ%3D%3D&secuencia=-1&t=1778364152#page=8",
+      "currency": "CLP",
+      "status": "approved_not_payment_verified"
+    },
+    {
+      "symbol": "ZOFRI",
+      "rut": "70.285.500-4",
+      "series": "unica",
+      "paymentDate": "2026-05-22",
+      "amount": 36.19,
+      "earningsYear": 2025,
+      "type": "definitivo",
+      "announcementDate": null,
+      "source": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=57e01481c0bba6dbf67e3c6211d921abVFdwQmVVNXFRVEJOUkVrMFRsUkpORTEzUFQwPQ%3D%3D&secuencia=-1&t=1777150441#page=2",
+      "currency": "CLP",
+      "status": "approved_not_payment_verified"
+    },
+    {
+      "symbol": "ZOFRI",
+      "rut": "70.285.500-4",
+      "series": "unica",
+      "paymentDate": "2026-11-27",
+      "amount": 36.19,
+      "earningsYear": 2025,
+      "type": "definitivo",
+      "announcementDate": null,
+      "source": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=57e01481c0bba6dbf67e3c6211d921abVFdwQmVVNXFRVEJOUkVrMFRsUkpORTEzUFQwPQ%3D%3D&secuencia=-1&t=1777150441#page=2",
+      "currency": "CLP",
+      "status": "approved_not_payment_verified"
+    }
+  ]
+}
