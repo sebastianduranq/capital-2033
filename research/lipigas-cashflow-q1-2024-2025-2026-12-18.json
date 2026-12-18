@@ -1,0 +1,56 @@
+{
+  "ticker": "LIPIGAS",
+  "issuerRut": "96928510-K",
+  "retrieved": "2026-12-18",
+  "unit": "CLP thousands",
+  "scope": "consolidated Q1 comparative unaudited; not annualized",
+  "source": "https://www.cmfchile.cl/institucional/mercados/entidad.php?aa=2025&control=svs&mercado=V&mm=03&pestania=3&rut=96928510&tipo=C&tipo_norma=IFRS&tipoentidad=RVEMI&vig=VI",
+  "rankingEligible": false,
+  "notes": "Interest classified in financing, deducted once. Adjusted cash excludes acquisitions and other investment flows; after-loan-principal measure excludes new borrowing. Consolidated dividends paid, not per-share events.",
+  "checks": [
+    "cash reconciliation both periods",
+    "positive dividends and adjusted FCF below simplified FCF both periods"
+  ],
+  "rows": [
+    {
+      "year": 2024,
+      "cfo": 31312407,
+      "ppe": 10018413,
+      "intangibles": 261937,
+      "interest": 4644603,
+      "leaseInterest": 477509,
+      "leasePrincipal": 4765684,
+      "loanPrincipal": 4309362,
+      "dividends": 5678726,
+      "investing": -12834161,
+      "financing": -15097073,
+      "fx": 1100341,
+      "openingCash": 115597511,
+      "closingCash": 120079025,
+      "fcf": 21032057,
+      "adjusted": 11144261,
+      "coverage": 1.9624579527168593,
+      "coverageAfterLoanPrincipal": 1.2035972505100616
+    },
+    {
+      "year": 2025,
+      "cfo": 32051564,
+      "ppe": 9956851,
+      "intangibles": 259793,
+      "interest": 4668118,
+      "leaseInterest": 512336,
+      "leasePrincipal": 5649849,
+      "loanPrincipal": 2590035,
+      "dividends": 9199536,
+      "investing": -13539161,
+      "financing": -16246827,
+      "fx": -290328,
+      "openingCash": 97949747,
+      "closingCash": 99924995,
+      "fcf": 21834920,
+      "adjusted": 11004617,
+      "coverage": 1.1962143525499547,
+      "coverageAfterLoanPrincipal": 0.9146746096759663
+    }
+  ]
+}
