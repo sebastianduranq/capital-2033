@@ -1,0 +1,288 @@
+{
+  "date": "2026-12-17",
+  "currency": "CLP",
+  "scope": "Secondary price snapshots; agreement is not proof of official close or independent feeds. Conflicts quarantined. No portfolio or ranking integration.",
+  "sources": [
+    {
+      "id": "bci",
+      "url": "https://bancobci.finmarketslive.cl/www/index.html",
+      "reportedTime": "15:59:31 Chile"
+    },
+    {
+      "id": "ft",
+      "url": "https://markets.ft.markitdigital.com/data/world/countries/chile",
+      "reportedTime": "19:04 GMT"
+    },
+    {
+      "id": "visfin",
+      "url": "https://visfin.cl/",
+      "reportedTime": null
+    }
+  ],
+  "rows": [
+    {
+      "symbol": "ALMENDRAL",
+      "observations": [
+        {
+          "source": "bci",
+          "price": 43.81
+        },
+        {
+          "source": "ft",
+          "price": 44
+        },
+        {
+          "source": "visfin",
+          "price": 43.81
+        }
+      ],
+      "status": "conflict",
+      "officialClose": null,
+      "eligibleForRanking": false
+    },
+    {
+      "symbol": "ANDINA-B",
+      "observations": [
+        {
+          "source": "bci",
+          "price": 4786.5
+        }
+      ],
+      "status": "single_source",
+      "officialClose": null,
+      "eligibleForRanking": false
+    },
+    {
+      "symbol": "BCI",
+      "observations": [
+        {
+          "source": "bci",
+          "price": 60910
+        },
+        {
+          "source": "ft",
+          "price": 60910
+        },
+        {
+          "source": "visfin",
+          "price": 60910
+        }
+      ],
+      "status": "agreement",
+      "officialClose": null,
+      "eligibleForRanking": false
+    },
+    {
+      "symbol": "BICE",
+      "observations": [
+        {
+          "source": "bci",
+          "price": 425.01
+        }
+      ],
+      "status": "single_source",
+      "officialClose": null,
+      "eligibleForRanking": false
+    },
+    {
+      "symbol": "BSANTANDER",
+      "observations": [
+        {
+          "source": "bci",
+          "price": 79.49
+        },
+        {
+          "source": "ft",
+          "price": 79.49
+        },
+        {
+          "source": "visfin",
+          "price": 79.49
+        }
+      ],
+      "status": "agreement",
+      "officialClose": null,
+      "eligibleForRanking": false
+    },
+    {
+      "symbol": "CAMANCHACA",
+      "observations": [
+        {
+          "source": "bci",
+          "price": 102.5
+        },
+        {
+          "source": "ft",
+          "price": 102.5
+        }
+      ],
+      "status": "agreement",
+      "officialClose": null,
+      "eligibleForRanking": false
+    },
+    {
+      "symbol": "CENCOMALLS",
+      "observations": [
+        {
+          "source": "bci",
+          "price": 2123
+        }
+      ],
+      "status": "single_source",
+      "officialClose": null,
+      "eligibleForRanking": false
+    },
+    {
+      "symbol": "CENCOSUD",
+      "observations": [
+        {
+          "source": "bci",
+          "price": 1705
+        },
+        {
+          "source": "ft",
+          "price": 1705
+        }
+      ],
+      "status": "agreement",
+      "officialClose": null,
+      "eligibleForRanking": false
+    },
+    {
+      "symbol": "CHILE",
+      "observations": [
+        {
+          "source": "bci",
+          "price": 190.51
+        }
+      ],
+      "status": "single_source",
+      "officialClose": null,
+      "eligibleForRanking": false
+    },
+    {
+      "symbol": "COPEC",
+      "observations": [
+        {
+          "source": "bci",
+          "price": 6321
+        }
+      ],
+      "status": "single_source",
+      "officialClose": null,
+      "eligibleForRanking": false
+    },
+    {
+      "symbol": "ENELCHILE",
+      "observations": [
+        {
+          "source": "bci",
+          "price": 86.25
+        },
+        {
+          "source": "ft",
+          "price": 86.25
+        }
+      ],
+      "status": "agreement",
+      "officialClose": null,
+      "eligibleForRanking": false
+    },
+    {
+      "symbol": "ENELGXCH",
+      "observations": [
+        {
+          "source": "ft",
+          "price": 630
+        },
+        {
+          "source": "visfin",
+          "price": 620.1
+        }
+      ],
+      "status": "conflict",
+      "officialClose": null,
+      "eligibleForRanking": false
+    },
+    {
+      "symbol": "FALABELLA",
+      "observations": [
+        {
+          "source": "bci",
+          "price": 6401
+        }
+      ],
+      "status": "single_source",
+      "officialClose": null,
+      "eligibleForRanking": false
+    },
+    {
+      "symbol": "LTM",
+      "observations": [
+        {
+          "source": "bci",
+          "price": 25.63
+        }
+      ],
+      "status": "single_source",
+      "officialClose": null,
+      "eligibleForRanking": false
+    },
+    {
+      "symbol": "SALFACORP",
+      "observations": [
+        {
+          "source": "bci",
+          "price": 1138
+        },
+        {
+          "source": "ft",
+          "price": 1138
+        },
+        {
+          "source": "visfin",
+          "price": 1138
+        }
+      ],
+      "status": "agreement",
+      "officialClose": null,
+      "eligibleForRanking": false
+    },
+    {
+      "symbol": "SMU",
+      "observations": [
+        {
+          "source": "bci",
+          "price": 110
+        },
+        {
+          "source": "ft",
+          "price": 110
+        },
+        {
+          "source": "visfin",
+          "price": 110
+        }
+      ],
+      "status": "agreement",
+      "officialClose": null,
+      "eligibleForRanking": false
+    },
+    {
+      "symbol": "SQM-B",
+      "observations": [
+        {
+          "source": "bci",
+          "price": 49880
+        },
+        {
+          "source": "ft",
+          "price": 49880
+        }
+      ],
+      "status": "agreement",
+      "officialClose": null,
+      "eligibleForRanking": false
+    }
+  ]
+}
