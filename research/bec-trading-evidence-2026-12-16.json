@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-16",
+  "consulted": "2026-12-17",
+  "source": "https://publish.bolchile.cl/AccionesPorPeriodo?menu=EST_MERCACC&mostrar=MERCADO_HOY",
+  "currency": "CLP",
+  "scope": "Partial BEC trading evidence; VWAP derived from amount/volume, not closing price. Last reported field inconsistent with session range; excluded from yield. Positive volume establishes reported trading on this date only.",
+  "rows": [
+    {
+      "symbol": "AGUAS-A",
+      "volume": 108166,
+      "amount": 34805655,
+      "trades": 1,
+      "lastReported": 318.5,
+      "max": 321.78,
+      "min": 321.78,
+      "vwap": 321.77999556237637,
+      "lastOutsideRange": true,
+      "eligibleForYield": false
+    },
+    {
+      "symbol": "ANDINA-A",
+      "volume": 8000,
+      "amount": 31240000,
+      "trades": 1,
+      "lastReported": 3984.3,
+      "max": 3905,
+      "min": 3905,
+      "vwap": 3905,
+      "lastOutsideRange": true,
+      "eligibleForYield": false
+    },
+    {
+      "symbol": "ANDINA-B",
+      "volume": 61177,
+      "amount": 294261370,
+      "trades": 3,
+      "lastReported": 4658.9,
+      "max": 4810,
+      "min": 4810,
+      "vwap": 4810,
+      "lastOutsideRange": true,
+      "eligibleForYield": false
+    },
+    {
+      "symbol": "BCI",
+      "volume": 1205,
+      "amount": 71216804,
+      "trades": 4,
+      "lastReported": 59800,
+      "max": 59792,
+      "min": 59100,
+      "vwap": 59101.08215767635,
+      "lastOutsideRange": true,
+      "eligibleForYield": false
+    },
+    {
+      "symbol": "BESALCO",
+      "volume": 1000,
+      "amount": 1219000,
+      "trades": 1,
+      "lastReported": 1218,
+      "max": 1219,
+      "min": 1219,
+      "vwap": 1219,
+      "lastOutsideRange": true,
+      "eligibleForYield": false
+    },
+    {
+      "symbol": "BSANTANDER",
+      "volume": 11722095,
+      "amount": 913385642,
+      "trades": 3,
+      "lastReported": 78.51,
+      "max": 77.92,
+      "min": 77.92,
+      "vwap": 77.9199999658764,
+      "lastOutsideRange": true,
+      "eligibleForYield": false
+    },
+    {
+      "symbol": "CAP",
+      "volume": 2577,
+      "amount": 8967702,
+      "trades": 1,
+      "lastReported": 3347.1,
+      "max": 3479.9,
+      "min": 3479.9,
+      "vwap": 3479.8998835855646,
+      "lastOutsideRange": true,
+      "eligibleForYield": false
+    }
+  ]
+}
