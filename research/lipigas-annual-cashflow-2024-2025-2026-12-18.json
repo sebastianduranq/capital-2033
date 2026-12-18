@@ -1,0 +1,51 @@
+{
+  "ticker": "LIPIGAS",
+  "issuer_rut": "96928510-K",
+  "retrieved": "2026-12-18",
+  "source": "https://www.cmfchile.cl/institucional/mercados/entidad.php?aa=2025&control=svs&mercado=V&mm=12&pestania=3&rut=96928510&tipo=C&tipo_norma=IFRS&tipoentidad=RVEMI&vig=VI",
+  "statement": "510000",
+  "unit": "CLP thousands",
+  "scope": "consolidated annual",
+  "status": "research_only",
+  "notes": "CMF standardized financing labels retained; related loan payments are not assumed to represent all debt amortization. Interest is financing-classified; no additional interest deduction. Cash dividends are not per-share events. Cash reconciliation and coverage sanity checks passed for both years.",
+  "rows": [
+    {
+      "year": 2024,
+      "cfo": 119913708,
+      "ppe": 51330530,
+      "intangibles": 2770448,
+      "interest": 17134535,
+      "leases": 21288219,
+      "dividends": 46906273,
+      "related_loan_payments": 10768756,
+      "investing": -54043667,
+      "financing": -84895802,
+      "fx": 1377997,
+      "opening": 115597511,
+      "closing": 97949747,
+      "fcf": 65812730,
+      "adjusted": 27389976,
+      "coverage": 0.5839299148751383,
+      "coverage_after_reported_related_loan_payments": 0.35434961971930706
+    },
+    {
+      "year": 2025,
+      "cfo": 169344750,
+      "ppe": 51214900,
+      "intangibles": 1617923,
+      "interest": 18048044,
+      "leases": 24049383,
+      "dividends": 57092846,
+      "related_loan_payments": 8594717,
+      "investing": -55381095,
+      "financing": -95837986,
+      "fx": 1188689,
+      "opening": 97949747,
+      "closing": 117264105,
+      "fcf": 116511927,
+      "adjusted": 74414500,
+      "coverage": 1.3033944743269585,
+      "coverage_after_reported_related_loan_payments": 1.1528551755853964
+    }
+  ]
+}
