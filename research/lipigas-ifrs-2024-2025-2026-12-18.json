@@ -1,0 +1,47 @@
+{
+  "ticker": "LIPIGAS",
+  "issuerRut": "96928510-K",
+  "retrieved": "2026-12-18",
+  "unit": "CLP thousands",
+  "scope": "consolidated annual comparative, partial fields",
+  "source": "https://www.cmfchile.cl/institucional/mercados/entidad.php?aa=2025&control=svs&mercado=V&mm=12&pestania=3&rut=96928510&tipo=C&tipo_norma=IFRS&tipoentidad=RVEMI&vig=VI",
+  "rankingEligible": false,
+  "rows": [
+    {
+      "year": 2024,
+      "assets": 784088322,
+      "liabilities": 560218496,
+      "equity": 223869826,
+      "parentEquity": 213974597,
+      "revenue": 889617048,
+      "operatingProfit": 97754390,
+      "parentProfit": 62000110,
+      "cash": 97949747,
+      "currentAssets": 227272330,
+      "currentLiabilities": 126878962
+    },
+    {
+      "year": 2025,
+      "assets": 826467295,
+      "liabilities": 571768089,
+      "equity": 254699206,
+      "parentEquity": 241597921,
+      "revenue": 944603955,
+      "operatingProfit": 122327753,
+      "parentProfit": 78929423,
+      "cash": 117264105,
+      "currentAssets": 237170692,
+      "currentLiabilities": 136250425
+    }
+  ],
+  "checks": [
+    "assets = liabilities + equity",
+    "parent equity <= total equity",
+    "cash <= current assets"
+  ],
+  "derived": {
+    "revenueGrowth": 0.061809637218193325,
+    "profitGrowth": 0.273052951035087,
+    "roe2025": 0.3465065160054277
+  }
+}
