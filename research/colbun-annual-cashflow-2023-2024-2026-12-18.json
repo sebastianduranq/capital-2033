@@ -1,0 +1,49 @@
+{
+  "symbol": "COLBUN",
+  "consulted": "2026-12-18",
+  "source": "https://www.cmfchile.cl/institucional/mercados/entidad.php?aa=2024&control=svs&mercado=V&mm=12&pestania=3&rut=96505760&tipo=C&tipo_norma=IFRS&tipoentidad=RVEMI&vig=VI",
+  "period": "Annual consolidated 2024 with 2023 comparative",
+  "unit": "USD thousands",
+  "scope": "Research only; capex is PPE purchases, excludes acquisitions and new financing; dividends are consolidated cash payments, not per-share events. Interest and lease payments classified in financing. Not eligible for ranking.",
+  "validation": "Exact opening plus operating, investing, financing and FX equals closing for both years; derived ratios computed from unrounded inputs.",
+  "rows": [
+    {
+      "year": 2023,
+      "ocf": 718326,
+      "capex": 521762,
+      "interest": 87042,
+      "leases": 11678,
+      "loanPayments": 32856,
+      "dividends": 304943,
+      "investing": -236084,
+      "financing": -431500,
+      "fx": -857,
+      "opening": 198063,
+      "closing": 247948,
+      "free": 196564,
+      "adjusted": 97844,
+      "afterLoans": 64988,
+      "coverage": 0.3208599639932709,
+      "coverageAfterLoans": 0.21311523792971146
+    },
+    {
+      "year": 2024,
+      "ocf": 465244,
+      "capex": 236027,
+      "interest": 87280,
+      "leases": 12639,
+      "loanPayments": 29000,
+      "dividends": 134726,
+      "investing": -56777,
+      "financing": -67023,
+      "fx": -15905,
+      "opening": 247948,
+      "closing": 573487,
+      "free": 229217,
+      "adjusted": 129298,
+      "afterLoans": 100298,
+      "coverage": 0.9597108204800855,
+      "coverageAfterLoans": 0.7444591244451702
+    }
+  ]
+}
