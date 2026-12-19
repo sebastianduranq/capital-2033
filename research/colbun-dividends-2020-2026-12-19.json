@@ -1,0 +1,33 @@
+{
+  "ticker": "COLBUN",
+  "retrieved": "2026-12-19",
+  "currency": "USD",
+  "shares": 17536167720,
+  "source": "https://www.cmfchile.cl/institucional/inc/inf_financiera/ifrs/safec_ifrs_verarchivo.php?auth=YWQzYTJkZGE1N2ZjMzU3YmNmNjY1M2Y3NGQzMTJjODg%3D&send=7aYpxxeEKlEkZhe%2F+mTp4jEzLj4kZCR3s8fi3z9majoOdNbK0JAvNa9y+LLRJIoh45iG0Jse2duiwhDOFX8HuA8b6x26hjqrBjyhfZZPMAfB8aqEC7VE2h3hxggrsubGIi2W9SkuqFQWrfl6egkXfi8yoUH8MuGDITM9wmZKgHklLqs%3D#page=94",
+  "source_period": "2021-03-31",
+  "notes": "Inicio de pago documentado; acciones al cierre 2020; importes totales reportados en miles USD. Sin conversión CLP ni garantía de exhaustividad. Provisorio: se usa importe de la resolución, no el de la propuesta posterior (81217 miles).",
+  "events": [
+    {
+      "date": "2020-05-12",
+      "type": "definitivo",
+      "usd_per_share": 0.00631,
+      "total_usd": 110630000
+    },
+    {
+      "date": "2020-05-12",
+      "type": "eventual",
+      "usd_per_share": 0.00285,
+      "total_usd": 50000000
+    },
+    {
+      "date": "2020-12-16",
+      "type": "provisorio",
+      "usd_per_share": 0.00463,
+      "total_usd": 81218000
+    }
+  ],
+  "checks": {
+    "rounding": "3/3",
+    "duplicates": "pass"
+  }
+}
