@@ -35,7 +35,7 @@ for symbol in SYMBOLS:
                 if close>0 and 0<=(today-datetime.date.fromisoformat(day)).days<=7:
                     prior[symbol]={"symbol":symbol,"close":close,"date":day,"currency":"CLP","source":"EODHD"}
                     break
-    except Exception as exc: print("Precio no actualizado",symbol,str(exc)[:160])
+    except Exception: print("Precio no actualizado",symbol)  # No registrar excepciones: pueden contener la URL con el token.
     # Dividendos se consultan solo si el presupuesto de API lo permite; nunca inferir fechas.
     time.sleep(.2)
 if prior:
