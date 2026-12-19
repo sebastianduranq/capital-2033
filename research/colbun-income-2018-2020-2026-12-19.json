@@ -1,0 +1,52 @@
+{
+  "ticker": "COLBUN",
+  "retrieved": "2026-12-19",
+  "currency": "USD",
+  "amount_unit": "thousands",
+  "eps_unit": "USD/share",
+  "status": "research_only",
+  "sources": [
+    "https://www.cmfchile.cl/institucional/inc/inf_financiera/ifrs/safec_ifrs_verarchivo.php?aa=2020&archivo=pdf_96505760_202012_c_20210127182349.pdf&auth=&desc_archivo=Estados+financieros+%28PDF%29&mm=12&rut=96505760&send=&tipo_archivo=PDF#page=6",
+    "https://www.cmfchile.cl/institucional/inc/inf_financiera/ifrs/safec_ifrs_verarchivo.php?auth=MDYwNGFhYmYzMGY3YzMxOWY4ZmQ3ZDBlZDE4YjYwMmY%3D&send=GX7SDaqB0U5TDOHDQIEOjLVudfWYY8msbEbL4HxT3%2FHYyMO7ooQeOeJLDEMD6MjFObuqP982ljrIBThcVAyg6LtnMBMd6KZkv5Mpwdg7WhOD5Z0lVYw6F9u547epXYxHPBAq8lYS1MSYeKAozmbozmTm+%2FPmSfSYq30RaDozNC%2Frjd4%3D#page=6"
+  ],
+  "note": "2018 comparative revenue from 2019 report; original 2018 report differs. Do not mix vintages. 2019 corroborated by 2020 report.",
+  "rows": [
+    {
+      "year": 2018,
+      "revenue": 1529387,
+      "operating_profit": 393600,
+      "profit_parent": 240350,
+      "profit_total": 230425,
+      "minority_profit": -9925,
+      "eps": 0.01371,
+      "operating_margin": 0.2573580133739858
+    },
+    {
+      "year": 2019,
+      "revenue": 1487387,
+      "operating_profit": 337210,
+      "profit_parent": 203047,
+      "profit_total": 201966,
+      "minority_profit": -1081,
+      "eps": 0.01158,
+      "operating_margin": 0.2267130208883095
+    },
+    {
+      "year": 2020,
+      "revenue": 1348868,
+      "operating_profit": 195761,
+      "profit_parent": 162893,
+      "profit_total": 89468,
+      "minority_profit": -73425,
+      "eps": 0.00929,
+      "operating_margin": 0.1451298422084296
+    }
+  ],
+  "tests": {
+    "profit_reconciliation": [
+      true,
+      true,
+      true
+    ]
+  }
+}
