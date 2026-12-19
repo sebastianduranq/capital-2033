@@ -1,0 +1,40 @@
+{
+  "retrieved": "2026-12-19",
+  "source_date": "2026-05-13",
+  "source": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=ff4a09b78ae26036192cacca095566dcVFdwQmVVNXFRVEZOUkUxNVRsUlZlRTVuUFQwPQ%3D%3D&secuencia=-1&t=1778674261",
+  "events": [
+    {
+      "symbol": "SMU",
+      "payment_date": "2025-06-04",
+      "amount_per_share": 0.54785,
+      "currency": "CLP",
+      "type": "provisorio",
+      "fiscal_year": 2025,
+      "status": "reported_paid"
+    },
+    {
+      "symbol": "SMU",
+      "payment_date": "2025-09-04",
+      "amount_per_share": 1.94579,
+      "currency": "CLP",
+      "type": "provisorio",
+      "fiscal_year": 2025,
+      "status": "reported_paid"
+    },
+    {
+      "symbol": "SMU",
+      "payment_date": "2025-12-02",
+      "amount_per_share": 4.24417,
+      "currency": "CLP",
+      "type": "provisorio",
+      "fiscal_year": 2025,
+      "status": "reported_paid"
+    }
+  ],
+  "tests": {
+    "unique": true,
+    "total": true,
+    "positive": true
+  },
+  "notes": "Definitivo 2025 de 1.48337 CLP por acción excluido: fecha de pago no verificada. Rectificación de acciones con derecho: 5739359097. No constituye historial completo."
+}
