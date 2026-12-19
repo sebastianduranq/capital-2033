@@ -1,0 +1,64 @@
+{
+  "ticker": "COLBUN",
+  "retrieved": "2026-12-19",
+  "currency": "USD",
+  "amount_unit": "thousands",
+  "eps_unit": "USD/share",
+  "status": "research_only",
+  "sources": [
+    "https://www.cmfchile.cl/institucional/mercados/entidad.php?aa=2022&auth=&control=svs&grupo=0&mercado=V&mm=12&orig=lista&pestania=3&row=AAAwy2ACTAAABywAAe&rut=96505760&rut_inc=&send=&tipo=C&tipo_norma=IFRS&tipoentidad=RVEMI&vig=VI"
+  ],
+  "note": "2022 consolidated report including 2021 comparative. Other gains are included in operating profit; do not interpret 2021 reported margin as recurring. No normalization without note-level evidence.",
+  "rows": [
+    {
+      "year": 2021,
+      "revenue": 1439744,
+      "operating_profit": 913680,
+      "profit_parent": 545298,
+      "profit_total": 540180,
+      "minority_profit": -5118,
+      "eps": 0.0311,
+      "assets": 6602508,
+      "liabilities": 3761082,
+      "equity": 2841426,
+      "other_gains": 606647,
+      "materials": 781973,
+      "employees": 79672,
+      "depreciation": 213163,
+      "other_expenses": 57903,
+      "operating_margin": 0.634612820056899
+    },
+    {
+      "year": 2022,
+      "revenue": 1974023,
+      "operating_profit": 466168,
+      "profit_parent": 295969,
+      "profit_total": 310467,
+      "minority_profit": 14498,
+      "eps": 0.01688,
+      "assets": 6605974,
+      "liabilities": 3653097,
+      "equity": 2952877,
+      "other_gains": -77674,
+      "materials": 1069431,
+      "employees": 84027,
+      "depreciation": 219514,
+      "other_expenses": 57209,
+      "operating_margin": 0.23615125051734454
+    }
+  ],
+  "tests": [
+    {
+      "year": 2021,
+      "profit": true,
+      "balance": true,
+      "operating": true
+    },
+    {
+      "year": 2022,
+      "profit": true,
+      "balance": true,
+      "operating": true
+    }
+  ]
+}
