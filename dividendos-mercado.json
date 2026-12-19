@@ -1,6 +1,21 @@
 {
-  "provider": "CMF",
+  "provider": "CMF / emisores",
   "events": [
+    {
+      "symbol": "SMU",
+      "payment_date": "2025-05-07",
+      "amount_per_share": 2.02487,
+      "currency": "CLP",
+      "type": "definitivo",
+      "fiscal_year": 2024,
+      "status": "reported_paid",
+      "source": "https://retargeting-smu-corporate-gcp-factory-prod-front.smu-service.cl/inversionistas",
+      "source_accessed_at": "2026-12-19",
+      "confirmation_source": "https://www.elmercurio.com/inversiones/acciones/ficha.aspx?id=SMU",
+      "date": "2025-05-07",
+      "dpa": 2.02487,
+      "kind": "Ordinario"
+    },
     {
       "symbol": "SMU",
       "payment_date": "2025-06-04",
@@ -57,8 +72,38 @@
       "date": "2026-05-06",
       "dpa": 1.48337,
       "kind": "Ordinario"
+    },
+    {
+      "symbol": "SMU",
+      "payment_date": "2026-06-03",
+      "amount_per_share": 0.0551,
+      "currency": "CLP",
+      "type": "provisorio",
+      "fiscal_year": 2026,
+      "status": "reported_paid",
+      "source": "https://retargeting-smu-corporate-gcp-factory-prod-front.smu-service.cl/inversionistas",
+      "source_accessed_at": "2026-12-19",
+      "confirmation_source": "https://www.elmercurio.com/inversiones/acciones/ficha.aspx?id=SMU",
+      "date": "2026-06-03",
+      "dpa": 0.0551,
+      "kind": "Ordinario"
+    },
+    {
+      "symbol": "SMU",
+      "payment_date": "2026-09-02",
+      "amount_per_share": 0.16931,
+      "currency": "CLP",
+      "type": "provisorio",
+      "fiscal_year": 2026,
+      "status": "reported_paid",
+      "source": "https://retargeting-smu-corporate-gcp-factory-prod-front.smu-service.cl/inversionistas",
+      "source_accessed_at": "2026-12-19",
+      "confirmation_source": "https://www.elmercurio.com/inversiones/acciones/ficha.aspx?id=SMU",
+      "date": "2026-09-02",
+      "dpa": 0.16931,
+      "kind": "Ordinario"
     }
   ],
   "updated_at": "2026-12-19",
-  "coverage": "Parcial: SMU ejercicio 2025; no implica cobertura anual completa ni yield verificado"
+  "coverage": "Parcial: SMU pagos identificados 2025–2026; no certifica cobertura anual ni yield. Fuentes corporativas y CMF por evento."
 }
