@@ -1,0 +1,31 @@
+{
+  "symbol": "COLBUN",
+  "currency": "USD",
+  "consulted": "2026-12-18",
+  "shares": 17536167720,
+  "source": "https://colbun.cl/docs/default-source/documentos-inversionistas/resultados-trimestrales/2025/4t25/colbun-sa-estados-financieros.pdf#page=112",
+  "corroboration": "https://financialfilings.com/filings/colbun-sa/annual-report/2026/61318752/",
+  "amountProvenance": "Exact totals carried from prior research; annual report corroborates rounded thousands only.",
+  "method": "Compare implied DPS to published five-decimal DPS within half a unit of last decimal. Not evidence of individual settlement or CLP conversion.",
+  "eligibleForRanking": false,
+  "rows": [
+    {
+      "year": 2024,
+      "amount": 99718998.43,
+      "dps": 0.00569,
+      "date": "2024-12-13",
+      "impliedDps": 0.00568647608885894,
+      "roundingPass": true,
+      "status": "payment_started_reported"
+    },
+    {
+      "year": 2025,
+      "amount": 78014892.92,
+      "dps": 0.00445,
+      "date": "2025-12-12",
+      "impliedDps": 0.00444879942788321,
+      "roundingPass": true,
+      "status": "payment_started_reported"
+    }
+  ]
+}
