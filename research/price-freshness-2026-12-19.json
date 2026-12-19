@@ -1,0 +1,217 @@
+{
+  "as_of": "2026-12-19",
+  "source": "precios.json",
+  "source_blob": "dbd1181335a50002258257b7fa6df8593bb70269",
+  "policy": "More than 7 calendar days is stale; recent does not imply verified or liquid.",
+  "reference": "https://eodhd.com/financial-apis/api-for-historical-data-and-volumes",
+  "counts": {
+    "recent_unverified": 20,
+    "stale": 14
+  },
+  "rows": [
+    {
+      "symbol": "AGUAS-A",
+      "date": "2026-12-18",
+      "age_days": 1,
+      "status": "recent_unverified"
+    },
+    {
+      "symbol": "ALMENDRAL",
+      "date": "2026-12-18",
+      "age_days": 1,
+      "status": "recent_unverified"
+    },
+    {
+      "symbol": "ANDINA-B",
+      "date": "2026-12-18",
+      "age_days": 1,
+      "status": "recent_unverified"
+    },
+    {
+      "symbol": "BCI",
+      "date": "2026-12-18",
+      "age_days": 1,
+      "status": "recent_unverified"
+    },
+    {
+      "symbol": "BICE",
+      "date": "2026-12-18",
+      "age_days": 1,
+      "status": "recent_unverified"
+    },
+    {
+      "symbol": "BSANTANDER",
+      "date": "2026-12-18",
+      "age_days": 1,
+      "status": "recent_unverified"
+    },
+    {
+      "symbol": "CAP",
+      "date": "2026-12-18",
+      "age_days": 1,
+      "status": "recent_unverified"
+    },
+    {
+      "symbol": "CCU",
+      "date": "2026-12-18",
+      "age_days": 1,
+      "status": "recent_unverified"
+    },
+    {
+      "symbol": "CENCOMALLS",
+      "date": "2026-12-18",
+      "age_days": 1,
+      "status": "recent_unverified"
+    },
+    {
+      "symbol": "CENCOSUD",
+      "date": "2026-12-18",
+      "age_days": 1,
+      "status": "recent_unverified"
+    },
+    {
+      "symbol": "CFINRENTAS",
+      "date": "2026-12-18",
+      "age_days": 1,
+      "status": "recent_unverified"
+    },
+    {
+      "symbol": "CFMITNIPSA",
+      "date": "2026-12-18",
+      "age_days": 1,
+      "status": "recent_unverified"
+    },
+    {
+      "symbol": "CHILE",
+      "date": "2026-12-18",
+      "age_days": 1,
+      "status": "recent_unverified"
+    },
+    {
+      "symbol": "CMPC",
+      "date": "2026-12-18",
+      "age_days": 1,
+      "status": "recent_unverified"
+    },
+    {
+      "symbol": "COLBUN",
+      "date": "2026-12-18",
+      "age_days": 1,
+      "status": "recent_unverified"
+    },
+    {
+      "symbol": "CONCHATORO",
+      "date": "2026-12-18",
+      "age_days": 1,
+      "status": "recent_unverified"
+    },
+    {
+      "symbol": "COPEC",
+      "date": "2026-12-18",
+      "age_days": 1,
+      "status": "recent_unverified"
+    },
+    {
+      "symbol": "ENELAM",
+      "date": "2026-12-18",
+      "age_days": 1,
+      "status": "recent_unverified"
+    },
+    {
+      "symbol": "ENELCHILE",
+      "date": "2026-12-18",
+      "age_days": 1,
+      "status": "recent_unverified"
+    },
+    {
+      "symbol": "ENELGXCH",
+      "date": "2026-12-18",
+      "age_days": 1,
+      "status": "recent_unverified"
+    },
+    {
+      "symbol": "FALABELLA",
+      "date": "2026-12-09",
+      "age_days": 10,
+      "status": "stale"
+    },
+    {
+      "symbol": "IAM",
+      "date": "2026-12-09",
+      "age_days": 10,
+      "status": "stale"
+    },
+    {
+      "symbol": "ITAUCL",
+      "date": "2026-12-09",
+      "age_days": 10,
+      "status": "stale"
+    },
+    {
+      "symbol": "LIPIGAS",
+      "date": "2026-12-09",
+      "age_days": 10,
+      "status": "stale"
+    },
+    {
+      "symbol": "NTGCLGAS",
+      "date": "2026-12-09",
+      "age_days": 10,
+      "status": "stale"
+    },
+    {
+      "symbol": "PARAUCO",
+      "date": "2026-12-07",
+      "age_days": 12,
+      "status": "stale"
+    },
+    {
+      "symbol": "PEHUENCHE",
+      "date": "2026-12-07",
+      "age_days": 12,
+      "status": "stale"
+    },
+    {
+      "symbol": "QUINENCO",
+      "date": "2026-12-07",
+      "age_days": 12,
+      "status": "stale"
+    },
+    {
+      "symbol": "SK",
+      "date": "2026-12-07",
+      "age_days": 12,
+      "status": "stale"
+    },
+    {
+      "symbol": "SMU",
+      "date": "2026-12-07",
+      "age_days": 12,
+      "status": "stale"
+    },
+    {
+      "symbol": "SONDA",
+      "date": "2026-12-07",
+      "age_days": 12,
+      "status": "stale"
+    },
+    {
+      "symbol": "SQM-B",
+      "date": "2026-12-07",
+      "age_days": 12,
+      "status": "stale"
+    },
+    {
+      "symbol": "VAPORES",
+      "date": "2026-12-07",
+      "age_days": 12,
+      "status": "stale"
+    },
+    {
+      "symbol": "ZOFRI",
+      "date": "2026-12-07",
+      "age_days": 12,
+      "status": "stale"
+    }
+  ]
+}
