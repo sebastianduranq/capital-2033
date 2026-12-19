@@ -1,0 +1,35 @@
+{
+  "ticker": "COLBUN",
+  "calendar_year": 2021,
+  "retrieved_on": "2026-12-19",
+  "source": {
+    "publisher": "CMF",
+    "document": "Estados financieros consolidados intermedios al 30-09-2021",
+    "note": 42,
+    "page": 116,
+    "url": "https://www.cmfchile.cl/institucional/inc/inf_financiera/ifrs/safec_ifrs_verarchivo.php?auth=M2ZiNzg5ZDU1ZWI4NGU0MmU0ZWE5OGY3ODU4MjM4NzY%3D&send=OxdTYtgRsZ4kWO9JGuBL4L%2FanU7WVbRJzq%2FagmynaPoZXWgrDbwCLSKwMi9EyLijyxV8tKUn0JzFexjzzGBoApQvYHjdGIuJyPdYbuXZ4sgwzVVHaEF8DlVKWeN4j4Sm7BPkz94RqaGmpwAT2GVr+Y9foEOJzE3E1KZm4wLqxDY4TVo%3D#page=117"
+  },
+  "coverage": "partial",
+  "events": [
+    {
+      "type": "provisorio",
+      "approved": "2021-08-10",
+      "payment_start": "2021-10-12",
+      "record_date": "2021-10-05",
+      "total_usd": 250000000
+    },
+    {
+      "type": "eventual",
+      "approved": "2021-09-15",
+      "payment_start": "2021-10-12",
+      "record_date": "2021-10-05",
+      "total_usd": 750000000
+    }
+  ],
+  "limitations": "No se verificó importe unitario ni tipo de cambio; no usar para yield. No representa año completo.",
+  "tests": {
+    "sum_usd": 1000000000,
+    "unique_events": true,
+    "date_order": true
+  }
+}
