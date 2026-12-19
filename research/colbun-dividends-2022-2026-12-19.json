@@ -1,0 +1,50 @@
+{
+  "ticker": "COLBUN",
+  "retrieved": "2026-12-19",
+  "source": "https://www.cmfchile.cl/institucional/inc/inf_financiera/ifrs/safec_ifrs_verarchivo.php?aa=2023&archivo=pdf_96505760_202303_c_20230512155823.pdf&desc_archivo=Estados+financieros+%28PDF%29&mm=03&rut=96505760&tipo_archivo=PDF#page=95",
+  "source_period": "2023-03-31",
+  "validation": {
+    "share_count": 17536167720,
+    "share_count_periods": [
+      "2022-12-31",
+      "2023-03-31"
+    ],
+    "rounding_checks": [
+      true,
+      true,
+      true
+    ],
+    "unique_event_keys": true,
+    "notes": "Final dividend approved amount 22649 thousand USD; earlier proposal 22648. 2023 share count independently corroborated at March 31; year-end corroborated by March 2024 statements."
+  },
+  "coverage": "partial; not CLP yield eligible",
+  "events": [
+    {
+      "date": "2022-05-12",
+      "fiscal_year": 2021,
+      "type": "final",
+      "usd_per_share": 0.00129,
+      "total_usd": 22649000,
+      "precision": "thousands USD",
+      "status": "payment_started"
+    },
+    {
+      "date": "2022-05-12",
+      "fiscal_year": 2021,
+      "type": "additional",
+      "usd_per_share": 0.00285,
+      "total_usd": 50000000,
+      "precision": "thousands USD",
+      "status": "payment_started"
+    },
+    {
+      "date": "2022-12-16",
+      "fiscal_year": 2022,
+      "type": "interim",
+      "usd_per_share": 0.00476,
+      "total_usd": 83518000,
+      "precision": "thousands USD",
+      "status": "payment_started"
+    }
+  ]
+}
