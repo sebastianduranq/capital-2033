@@ -3,6 +3,22 @@
   "events": [
     {
       "symbol": "SMU",
+      "payment_date": "2019-05-08",
+      "amount_per_share": 1.71673,
+      "currency": "CLP",
+      "type": "definitivo",
+      "fiscal_year": 2018,
+      "status": "reported_paid",
+      "source": "https://assets.ctfassets.net/63tonbtz0lhl/6pgPHWBGGyA2IrwwtE25EU/e4df32c2d181ba6430a53fb87ff62358/SMU_-_3T19_Reporte_Resultados.pdf#page=27",
+      "source_accessed_at": "2026-12-19",
+      "confirmation_source": "https://bolsachile.com/cl/dividendos/smu",
+      "date": "2019-05-08",
+      "dpa": 1.71673,
+      "kind": "Ordinario",
+      "notes": "Informe emisor documenta fecha acordada; historial secundario registra pago. No acredita liquidación individual."
+    },
+    {
+      "symbol": "SMU",
       "payment_date": "2020-04-28",
       "amount_per_share": 4.49327,
       "currency": "CLP",
@@ -378,5 +394,5 @@
     }
   ],
   "updated_at": "2026-12-19",
-  "coverage": "Parcial: SMU pagos identificados 2020–2026; no certifica cobertura anual ni yield. 2019 pendiente de fuente primaria. Discrepancia de fecha 2024-12-04 (emisor y Mercurio) frente a 2024-12-05 (EEFF CMF septiembre 2025), pendiente de formulario de reparto. Clasificación 2021-06-23 según EEFF CMF."
+  "coverage": "Parcial: SMU pagos identificados 2019–2026; no certifica cobertura anual ni yield. 2019: fecha acordada en informe emisor y pago registrado en historial secundario. Discrepancia de fecha 2024-12-04 (emisor y Mercurio) frente a 2024-12-05 (EEFF CMF septiembre 2025), pendiente de formulario de reparto. Clasificación 2021-06-23 según EEFF CMF."
 }
