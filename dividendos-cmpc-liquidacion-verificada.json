@@ -1,0 +1,19 @@
+{
+  "accessed_at": "2026-12-20",
+  "status": "verified_settlement_not_integrated",
+  "events": [
+    {
+      "symbol": "CMPC",
+      "dividend_number": 287,
+      "payment_date": "2026-05-12",
+      "original_currency": "USD",
+      "original_amount_per_share": 0.0105,
+      "fx_date": "2026-05-06",
+      "fx_clp_per_usd": 905.36,
+      "clp_per_share": 9.50628,
+      "source": "https://www.cmpc.com/assets/uploads/2026/05/Informacio%CC%81n-Tipo-de-Cambio-Dividendo-287.pdf",
+      "payment_source": "https://acciones.cmpc.cl/pago_dividendos.jsp"
+    }
+  ],
+  "validation": "Matched existing candidate ID, date and USD amount; exact decimal multiplication; do not count as additional event or enable yield until integration and coverage validation."
+}
