@@ -1,0 +1,126 @@
+{
+  "accessed_at": "2026-12-20",
+  "source": "https://acciones.cmpc.cl/pago_dividendos.jsp",
+  "reference_clp_source": "https://findata.cl/calendario/dividendos/cmpc",
+  "annual_crosscheck": "https://www.cmpc.com/pdf/REPORTE-INTEGRADO-CMPC-2023-1.pdf#page=25",
+  "notes": "Staging only. CLP values rounded to cents, not exact settlement. Annual report rounds 2022 USD total to 0.19880. Dividend 282 counted once on issuer payment date; classifications omitted pending reconciliation. Do not import into operational yield until currency and coverage checks pass.",
+  "events": [
+    {
+      "symbol": "CMPC",
+      "dividend_number": 275,
+      "payment_date": "2021-07-30",
+      "original_currency": "USD",
+      "original_amount_per_share": 0.032,
+      "reference_clp_rounded": 24.03,
+      "status": "candidate_not_for_yield"
+    },
+    {
+      "symbol": "CMPC",
+      "dividend_number": 276,
+      "payment_date": "2021-09-30",
+      "original_currency": "USD",
+      "original_amount_per_share": 0.1,
+      "reference_clp_rounded": 78.72,
+      "status": "candidate_not_for_yield"
+    },
+    {
+      "symbol": "CMPC",
+      "dividend_number": 277,
+      "payment_date": "2021-12-29",
+      "original_currency": "USD",
+      "original_amount_per_share": 0.053,
+      "reference_clp_rounded": 46.04,
+      "status": "candidate_not_for_yield"
+    },
+    {
+      "symbol": "CMPC",
+      "dividend_number": 278,
+      "payment_date": "2022-05-11",
+      "original_currency": "USD",
+      "original_amount_per_share": 0.042698,
+      "reference_clp_rounded": 36.69,
+      "status": "candidate_not_for_yield"
+    },
+    {
+      "symbol": "CMPC",
+      "dividend_number": 279,
+      "payment_date": "2022-09-01",
+      "original_currency": "USD",
+      "original_amount_per_share": 0.0761,
+      "reference_clp_rounded": 69.25,
+      "status": "candidate_not_for_yield"
+    },
+    {
+      "symbol": "CMPC",
+      "dividend_number": 280,
+      "payment_date": "2022-12-12",
+      "original_currency": "USD",
+      "original_amount_per_share": 0.08,
+      "reference_clp_rounded": 70.55,
+      "status": "candidate_not_for_yield"
+    },
+    {
+      "symbol": "CMPC",
+      "dividend_number": 281,
+      "payment_date": "2023-05-10",
+      "original_currency": "USD",
+      "original_amount_per_share": 0.0842,
+      "reference_clp_rounded": 67.87,
+      "status": "candidate_not_for_yield"
+    },
+    {
+      "symbol": "CMPC",
+      "dividend_number": 282,
+      "payment_date": "2024-01-10",
+      "original_currency": "USD",
+      "original_amount_per_share": 0.04883721,
+      "reference_clp_rounded": 43.19,
+      "status": "candidate_not_for_yield"
+    },
+    {
+      "symbol": "CMPC",
+      "dividend_number": 283,
+      "payment_date": "2024-05-08",
+      "original_currency": "USD",
+      "original_amount_per_share": 0.0237113,
+      "reference_clp_rounded": 22.63,
+      "status": "candidate_not_for_yield"
+    },
+    {
+      "symbol": "CMPC",
+      "dividend_number": 284,
+      "payment_date": "2024-09-26",
+      "original_currency": "USD",
+      "original_amount_per_share": 0.0168,
+      "reference_clp_rounded": 15.51,
+      "status": "candidate_not_for_yield"
+    },
+    {
+      "symbol": "CMPC",
+      "dividend_number": 285,
+      "payment_date": "2024-12-30",
+      "original_currency": "USD",
+      "original_amount_per_share": 0.0168,
+      "reference_clp_rounded": 16.65,
+      "status": "candidate_not_for_yield"
+    },
+    {
+      "symbol": "CMPC",
+      "dividend_number": 286,
+      "payment_date": "2025-05-08",
+      "original_currency": "USD",
+      "original_amount_per_share": 0.0175,
+      "reference_clp_rounded": 16.72,
+      "status": "candidate_not_for_yield"
+    },
+    {
+      "symbol": "CMPC",
+      "dividend_number": 287,
+      "payment_date": "2026-05-12",
+      "original_currency": "USD",
+      "original_amount_per_share": 0.0105,
+      "reference_clp_rounded": 9.51,
+      "status": "candidate_not_for_yield"
+    }
+  ]
+}
