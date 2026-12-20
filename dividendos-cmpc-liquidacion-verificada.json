@@ -4,6 +4,18 @@
   "events": [
     {
       "symbol": "CMPC",
+      "dividend_number": 275,
+      "payment_date": "2021-07-30",
+      "original_currency": "USD",
+      "original_amount_per_share": 0.032,
+      "fx_date": "2021-07-23",
+      "fx_clp_per_usd": 750.81,
+      "clp_per_share": 24.02592,
+      "source": "https://www.cmpc.com/assets/uploads/2021/07/Informacion-Tipo-de-Cambio-Dividendo-v1.pdf",
+      "payment_source": "https://acciones.cmpc.cl/pago_dividendos.jsp"
+    },
+    {
+      "symbol": "CMPC",
       "dividend_number": 277,
       "payment_date": "2021-12-29",
       "original_currency": "USD",
@@ -127,5 +139,5 @@
       "payment_source": "https://acciones.cmpc.cl/pago_dividendos.jsp"
     }
   ],
-  "validation": "Matched candidate IDs and USD amounts; conversion checked to 1e-8 CLP, rounded reference and FX date preceding payment checked for new records. Payment dates inherited from issuer registry staging. Do not count as additional events or enable yield until integration and coverage validation. Batch 278/280/283 checked at published precision, rounded reference, unique IDs and FX dates. 278 certificate inconsistent classification; omitted. 281 excluded: published 67.867726 differs from 0.0842 * 806.3 = 67.89045999999999. Source https://www.cmpc.com/assets/uploads/2023/05/Informacion-tipo-de-cambio-dividendo-281.pdf; reviewed 2026-12-20. 277: issuer publishes two decimals only; calculated 46.04428 rounds to 46.04, matched candidate and unique ID; do not infer exact settlement beyond published precision. Reviewed 2026-12-20. 279: issuer certificate and payment registry cross-checked 2026-12-20; conversion rounds to published four decimals; unique ID and FX date checked."
+  "validation": "Matched candidate IDs and USD amounts; conversion checked to 1e-8 CLP, rounded reference and FX date preceding payment checked for new records. Payment dates inherited from issuer registry staging. Do not count as additional events or enable yield until integration and coverage validation. Batch 278/280/283 checked at published precision, rounded reference, unique IDs and FX dates. 278 certificate inconsistent classification; omitted. 281 excluded: published 67.867726 differs from 0.0842 * 806.3 = 67.89045999999999. Source https://www.cmpc.com/assets/uploads/2023/05/Informacion-tipo-de-cambio-dividendo-281.pdf; reviewed 2026-12-20. 277: issuer publishes two decimals only; calculated 46.04428 rounds to 46.04, matched candidate and unique ID; do not infer exact settlement beyond published precision. Reviewed 2026-12-20. 279: issuer certificate and payment registry cross-checked 2026-12-20; conversion rounds to published four decimals; unique ID and FX date checked. 275: issuer certificate and registry checked 2026-12-20; arithmetic, unique ID, chronological dates and secondary rounded amount checked. 2022 annual financial statements report 280 as CLP 74 versus certificate 70.5496; retain certificate but flag discrepancy for reconciliation before integration. Source https://s23.q4cdn.com/927837516/files/doc_financials/2022/q4/Estados-Financieros-CMPC-Diciembre-2022.pdf."
 }
