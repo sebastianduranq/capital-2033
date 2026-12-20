@@ -1,0 +1,90 @@
+{
+  "reviewed_at": "2026-12-20",
+  "status": "staging_only",
+  "checks": [
+    {
+      "id": 275,
+      "precision": 5,
+      "pass": true
+    },
+    {
+      "id": 277,
+      "precision": 2,
+      "pass": true
+    },
+    {
+      "id": 278,
+      "precision": 8,
+      "pass": true
+    },
+    {
+      "id": 279,
+      "precision": 4,
+      "pass": true
+    },
+    {
+      "id": 280,
+      "precision": 4,
+      "pass": true
+    },
+    {
+      "id": 282,
+      "precision": 8,
+      "pass": true
+    },
+    {
+      "id": 283,
+      "precision": 6,
+      "pass": true
+    },
+    {
+      "id": 284,
+      "precision": 6,
+      "pass": true
+    },
+    {
+      "id": 285,
+      "precision": 6,
+      "pass": true
+    },
+    {
+      "id": 286,
+      "precision": 6,
+      "pass": true
+    },
+    {
+      "id": 287,
+      "precision": 5,
+      "pass": true
+    }
+  ],
+  "unresolved": [
+    {
+      "id": 276,
+      "payment_date": "2021-09-30",
+      "usd": 0.1,
+      "secondary_clp": 78.724,
+      "official_rounded_clp": 79,
+      "status": "corroborated_not_certified",
+      "sources": [
+        "https://acciones.cmpc.cl/pago_dividendos.jsp",
+        "https://cmpcadmin.investor-relations.co/uploads/Financial_Statement_b6bb7591f8.pdf",
+        "https://es.investing.com/equities/cmpc-dividends",
+        "https://findata.cl/calendario/dividendos/cmpc"
+      ]
+    },
+    {
+      "id": 281,
+      "status": "conflicting",
+      "secondary_clp": [
+        67.582288,
+        67.87
+      ],
+      "sources": [
+        "https://es.investing.com/equities/cmpc-dividends",
+        "https://findata.cl/calendario/dividendos/cmpc"
+      ]
+    }
+  ],
+  "notes": "Precision-aware arithmetic passes 11 records; prior fixed tolerance 1e-8 incorrectly rejects 283 at six published decimals. No yield integration. 280 remains disputed against annual statements."
+}
