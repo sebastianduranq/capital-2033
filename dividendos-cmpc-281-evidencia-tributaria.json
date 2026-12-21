@@ -1,0 +1,20 @@
+{
+  "symbol": "CMPC",
+  "dividend_number": 281,
+  "payment_date": "2023-05-10",
+  "original_currency": "USD",
+  "original_amount_per_share": 0.0842,
+  "reported_clp_per_share": 67.867726,
+  "fx_clp_per_usd_previously_reported": 806.3,
+  "calculated_clp_per_share": 67.89045999999999,
+  "implied_fx": 806.0300000000001,
+  "status": "documentary_amount_corroborated_fx_unresolved",
+  "eligible_for_yield": false,
+  "accessed_at": "2026-12-20",
+  "sources": [
+    "https://www.fynsa.com/wp-content/uploads/2024/03/CMPC.pdf#page=1",
+    "https://acciones.cmpc.cl/pago_dividendos.jsp",
+    "https://www.cmpc.com/assets/uploads/2023/05/Informacion-tipo-de-cambio-dividendo-281.pdf"
+  ],
+  "note": "Tax annex corroborates reported CLP amount; does not resolve FX mismatch. Not an additional payment."
+}
