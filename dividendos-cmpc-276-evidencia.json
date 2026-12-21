@@ -1,0 +1,20 @@
+{
+  "accessed_at": "2026-12-20",
+  "status": "corroborated_secondary_not_integrated",
+  "symbol": "CMPC",
+  "dividend_number": 276,
+  "payment_date": "2021-09-30",
+  "original_currency": "USD",
+  "original_amount_per_share": 0.1,
+  "reported_clp_per_share": 78.724,
+  "official_rounded_clp_per_share": 79,
+  "secondary_rounded_clp_per_share": 78.72,
+  "fx_clp_per_usd": null,
+  "sources": {
+    "issuer_registry": "https://acciones.cmpc.cl/pago_dividendos.jsp",
+    "issuer_financial_statements": "https://cmpcadmin.investor-relations.co/uploads/Financial_Statement_b6bb7591f8.pdf#page=146",
+    "secondary": "https://www.elmercurio.com/inversiones/acciones/Ficha.aspx?id=CMPC",
+    "secondary_rounded": "https://findata.cl/calendario/dividendos/cmpc"
+  },
+  "limitations": "Individual settlement certificate missing; do not infer FX or enable yield. Secondary precision is not certified."
+}
