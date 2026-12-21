@@ -5,12 +5,16 @@ on:
       - 'research/**'
       - 'tests/**'
       - 'index.html'
+      - 'dividendos-mercado.json'
+      - 'dividend-quality-gate.mjs'
       - '.github/workflows/research-validation.yml'
   pull_request:
     paths:
       - 'research/**'
       - 'tests/**'
       - 'index.html'
+      - 'dividendos-mercado.json'
+      - 'dividend-quality-gate.mjs'
       - '.github/workflows/research-validation.yml'
 permissions:
   contents: read
@@ -25,3 +29,4 @@ jobs:
           node-version: '22'
       - run: node tests/price-reconciliation.cjs
       - run: node tests/fundamentals-2025.cjs
+      - run: node tests/public-evidence.cjs
