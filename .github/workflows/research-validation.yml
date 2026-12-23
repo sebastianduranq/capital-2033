@@ -31,3 +31,4 @@ jobs:
       - run: node tests/fundamentals-2025.cjs
       - run: node tests/public-evidence.cjs
       - run: node tests/budget-ranking.cjs
+      - run: node tests/sustainable-income.cjs
