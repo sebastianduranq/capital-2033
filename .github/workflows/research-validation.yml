@@ -33,3 +33,4 @@ jobs:
       - run: node tests/budget-ranking.cjs
       - run: node tests/sustainable-income.cjs
       - run: node tests/collapsible-sections.cjs
+      - run: node tests/dual-brokers.cjs
