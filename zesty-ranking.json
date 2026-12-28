@@ -1,0 +1,1226 @@
+{
+  "schema": "capital2033-zesty-v1",
+  "source": "https://dividends.zestyfinance.com/ranking/",
+  "provider": "Zesty (fuente secundaria; atribuye datos a CMF y Bolsa de Santiago)",
+  "asOf": "2026-12-27",
+  "accessedAt": "2026-12-28",
+  "period": "TTM",
+  "currency": "CLP",
+  "precision": "Cifras redondeadas tal como se muestran; no equivalen a comprobantes de pago. El extraordinario se informa separado cuando se muestra; null no significa ausencia.",
+  "frequencyBasis": "Frecuencia de los últimos 3 años (a) o pagos TTM (t); m mensual. Constancia 2021–2025.",
+  "rows": [
+    {
+      "symbol": "MINERA",
+      "reportedYieldPct": 11.3,
+      "dpaOrdinaryShown": 1265,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 5
+    },
+    {
+      "symbol": "PROVIDA",
+      "reportedYieldPct": 10.4,
+      "dpaOrdinaryShown": 509,
+      "dpaExtraShown": null,
+      "frequency": "2a",
+      "constancy": 5
+    },
+    {
+      "symbol": "FROWARD",
+      "reportedYieldPct": 10,
+      "dpaOrdinaryShown": 48,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 5
+    },
+    {
+      "symbol": "AFPCAPITAL",
+      "reportedYieldPct": 9.2,
+      "dpaOrdinaryShown": 27,
+      "dpaExtraShown": null,
+      "frequency": "2a",
+      "constancy": 5
+    },
+    {
+      "symbol": "EMBONOR-A",
+      "reportedYieldPct": 8.8,
+      "dpaOrdinaryShown": 140,
+      "dpaExtraShown": null,
+      "frequency": "2a",
+      "constancy": 5
+    },
+    {
+      "symbol": "QUINENCO",
+      "reportedYieldPct": 8.7,
+      "dpaOrdinaryShown": 409,
+      "dpaExtraShown": null,
+      "frequency": "2a",
+      "constancy": 5
+    },
+    {
+      "symbol": "QUILICURA",
+      "reportedYieldPct": 8.6,
+      "dpaOrdinaryShown": 93,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 5
+    },
+    {
+      "symbol": "EMBONOR-B",
+      "reportedYieldPct": 8.2,
+      "dpaOrdinaryShown": 147,
+      "dpaExtraShown": null,
+      "frequency": "2a",
+      "constancy": 5
+    },
+    {
+      "symbol": "ENLASA",
+      "reportedYieldPct": 7.8,
+      "dpaOrdinaryShown": 82,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 5
+    },
+    {
+      "symbol": "VAPORES",
+      "reportedYieldPct": 7.7,
+      "dpaOrdinaryShown": 4,
+      "dpaExtraShown": 5,
+      "frequency": "1a",
+      "constancy": 5
+    },
+    {
+      "symbol": "HABITAT",
+      "reportedYieldPct": 7.7,
+      "dpaOrdinaryShown": 100,
+      "dpaExtraShown": null,
+      "frequency": "3a",
+      "constancy": 5
+    },
+    {
+      "symbol": "ZOFRI",
+      "reportedYieldPct": 7.5,
+      "dpaOrdinaryShown": 72,
+      "dpaExtraShown": null,
+      "frequency": "2a",
+      "constancy": 5
+    },
+    {
+      "symbol": "SMSAAM",
+      "reportedYieldPct": 7.2,
+      "dpaOrdinaryShown": 10,
+      "dpaExtraShown": null,
+      "frequency": "2a",
+      "constancy": 5
+    },
+    {
+      "symbol": "CFIBTGRCA",
+      "reportedYieldPct": 7.1,
+      "dpaOrdinaryShown": 1500,
+      "dpaExtraShown": null,
+      "frequency": "4a",
+      "constancy": 5
+    },
+    {
+      "symbol": "PEHUENCHE",
+      "reportedYieldPct": 7.1,
+      "dpaOrdinaryShown": 190,
+      "dpaExtraShown": null,
+      "frequency": "3a",
+      "constancy": 5
+    },
+    {
+      "symbol": "CFINRENTAS",
+      "reportedYieldPct": 7,
+      "dpaOrdinaryShown": 136,
+      "dpaExtraShown": null,
+      "frequency": "5a",
+      "constancy": 5
+    },
+    {
+      "symbol": "CFIHMCREPA",
+      "reportedYieldPct": 7,
+      "dpaOrdinaryShown": 64,
+      "dpaExtraShown": null,
+      "frequency": "3t",
+      "constancy": 0
+    },
+    {
+      "symbol": "NAVIERA",
+      "reportedYieldPct": 7,
+      "dpaOrdinaryShown": 3,
+      "dpaExtraShown": null,
+      "frequency": "2a",
+      "constancy": 5
+    },
+    {
+      "symbol": "TRICAHUE",
+      "reportedYieldPct": 6.9,
+      "dpaOrdinaryShown": 97,
+      "dpaExtraShown": null,
+      "frequency": "3a",
+      "constancy": 5
+    },
+    {
+      "symbol": "WATTS",
+      "reportedYieldPct": 6.6,
+      "dpaOrdinaryShown": 40,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 2
+    },
+    {
+      "symbol": "OXIQUIM",
+      "reportedYieldPct": 6.5,
+      "dpaOrdinaryShown": 1045,
+      "dpaExtraShown": null,
+      "frequency": "3a",
+      "constancy": 5
+    },
+    {
+      "symbol": "SOQUICOM",
+      "reportedYieldPct": 6.5,
+      "dpaOrdinaryShown": 25,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 5
+    },
+    {
+      "symbol": "ENELGXCH",
+      "reportedYieldPct": 6.4,
+      "dpaOrdinaryShown": 41,
+      "dpaExtraShown": null,
+      "frequency": "2a",
+      "constancy": 5
+    },
+    {
+      "symbol": "SCOTIABKCL",
+      "reportedYieldPct": 6.2,
+      "dpaOrdinaryShown": 25,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 5
+    },
+    {
+      "symbol": "ANDINA-A",
+      "reportedYieldPct": 6.2,
+      "dpaOrdinaryShown": 241,
+      "dpaExtraShown": null,
+      "frequency": "5a",
+      "constancy": 5
+    },
+    {
+      "symbol": "FEPASA",
+      "reportedYieldPct": 6.1,
+      "dpaOrdinaryShown": 0.35,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 5
+    },
+    {
+      "symbol": "COLBUN",
+      "reportedYieldPct": 5.9,
+      "dpaOrdinaryShown": 9,
+      "dpaExtraShown": null,
+      "frequency": "2a",
+      "constancy": 5
+    },
+    {
+      "symbol": "LIPIGAS",
+      "reportedYieldPct": 5.9,
+      "dpaOrdinaryShown": 621,
+      "dpaExtraShown": null,
+      "frequency": "5a",
+      "constancy": 5
+    },
+    {
+      "symbol": "IAM",
+      "reportedYieldPct": 5.8,
+      "dpaOrdinaryShown": 52,
+      "dpaExtraShown": null,
+      "frequency": "2a",
+      "constancy": 5
+    },
+    {
+      "symbol": "AGUAS-A",
+      "reportedYieldPct": 5.6,
+      "dpaOrdinaryShown": 18,
+      "dpaExtraShown": null,
+      "frequency": "2a",
+      "constancy": 5
+    },
+    {
+      "symbol": "EDELMAG",
+      "reportedYieldPct": 5.6,
+      "dpaOrdinaryShown": 437,
+      "dpaExtraShown": null,
+      "frequency": "4a",
+      "constancy": 5
+    },
+    {
+      "symbol": "ANDINA-B",
+      "reportedYieldPct": 5.5,
+      "dpaOrdinaryShown": 265,
+      "dpaExtraShown": null,
+      "frequency": "5a",
+      "constancy": 5
+    },
+    {
+      "symbol": "CFIARRAA-E",
+      "reportedYieldPct": 5.3,
+      "dpaOrdinaryShown": 2853,
+      "dpaExtraShown": null,
+      "frequency": "1t",
+      "constancy": 0
+    },
+    {
+      "symbol": "CHILE",
+      "reportedYieldPct": 5.3,
+      "dpaOrdinaryShown": 10,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 5
+    },
+    {
+      "symbol": "CGET",
+      "reportedYieldPct": 5.2,
+      "dpaOrdinaryShown": 9,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 4
+    },
+    {
+      "symbol": "CONCHATORO",
+      "reportedYieldPct": 5.2,
+      "dpaOrdinaryShown": 46,
+      "dpaExtraShown": null,
+      "frequency": "4a",
+      "constancy": 5
+    },
+    {
+      "symbol": "CIC",
+      "reportedYieldPct": 5,
+      "dpaOrdinaryShown": 0.85,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 3
+    },
+    {
+      "symbol": "ITAUCL",
+      "reportedYieldPct": 4.9,
+      "dpaOrdinaryShown": 1187,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 4
+    },
+    {
+      "symbol": "MARINSA",
+      "reportedYieldPct": 4.9,
+      "dpaOrdinaryShown": 5,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 2
+    },
+    {
+      "symbol": "ALMENDRAL",
+      "reportedYieldPct": 4.9,
+      "dpaOrdinaryShown": 2,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 5
+    },
+    {
+      "symbol": "CFITODPA-E",
+      "reportedYieldPct": 4.8,
+      "dpaOrdinaryShown": 5,
+      "dpaExtraShown": null,
+      "frequency": "m",
+      "constancy": 5
+    },
+    {
+      "symbol": "SQM-A",
+      "reportedYieldPct": 4.7,
+      "dpaOrdinaryShown": 2257,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 4
+    },
+    {
+      "symbol": "CFIFALCTAC",
+      "reportedYieldPct": 4.6,
+      "dpaOrdinaryShown": 162,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 5
+    },
+    {
+      "symbol": "SQM-B",
+      "reportedYieldPct": 4.6,
+      "dpaOrdinaryShown": 2257,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 4
+    },
+    {
+      "symbol": "VICONTO",
+      "reportedYieldPct": 4.5,
+      "dpaOrdinaryShown": 1,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 3
+    },
+    {
+      "symbol": "NTGCLGAS",
+      "reportedYieldPct": 4.3,
+      "dpaOrdinaryShown": 32,
+      "dpaExtraShown": 50,
+      "frequency": "1a",
+      "constancy": 5
+    },
+    {
+      "symbol": "ENTEL",
+      "reportedYieldPct": 4.3,
+      "dpaOrdinaryShown": 255,
+      "dpaExtraShown": null,
+      "frequency": "2a",
+      "constancy": 5
+    },
+    {
+      "symbol": "PLANVITAL",
+      "reportedYieldPct": 4.3,
+      "dpaOrdinaryShown": 11,
+      "dpaExtraShown": null,
+      "frequency": "2a",
+      "constancy": 5
+    },
+    {
+      "symbol": "BSANTANDER",
+      "reportedYieldPct": 4.3,
+      "dpaOrdinaryShown": 3,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 5
+    },
+    {
+      "symbol": "CFIMBIDA-A",
+      "reportedYieldPct": 4.2,
+      "dpaOrdinaryShown": 784,
+      "dpaExtraShown": null,
+      "frequency": "1t",
+      "constancy": 0
+    },
+    {
+      "symbol": "ENELCHILE",
+      "reportedYieldPct": 4.2,
+      "dpaOrdinaryShown": 3,
+      "dpaExtraShown": null,
+      "frequency": "2a",
+      "constancy": 5
+    },
+    {
+      "symbol": "EISA",
+      "reportedYieldPct": 4.1,
+      "dpaOrdinaryShown": 21,
+      "dpaExtraShown": null,
+      "frequency": "2a",
+      "constancy": 5
+    },
+    {
+      "symbol": "ESSBIO-C",
+      "reportedYieldPct": 4.1,
+      "dpaOrdinaryShown": 0.37,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 5
+    },
+    {
+      "symbol": "DUNCANFOX",
+      "reportedYieldPct": 4,
+      "dpaOrdinaryShown": 58,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 5
+    },
+    {
+      "symbol": "PUCOBRE",
+      "reportedYieldPct": 3.9,
+      "dpaOrdinaryShown": 712,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 5
+    },
+    {
+      "symbol": "CAROZZI",
+      "reportedYieldPct": 3.9,
+      "dpaOrdinaryShown": 129,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 5
+    },
+    {
+      "symbol": "CFIBMPEU-E",
+      "reportedYieldPct": 3.8,
+      "dpaOrdinaryShown": 83,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 2
+    },
+    {
+      "symbol": "POTASIOS-A",
+      "reportedYieldPct": 3.7,
+      "dpaOrdinaryShown": 9,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 3
+    },
+    {
+      "symbol": "ENAEX",
+      "reportedYieldPct": 3.5,
+      "dpaOrdinaryShown": 908,
+      "dpaExtraShown": null,
+      "frequency": "4a",
+      "constancy": 5
+    },
+    {
+      "symbol": "CFICOMDPB",
+      "reportedYieldPct": 3.4,
+      "dpaOrdinaryShown": 1643,
+      "dpaExtraShown": null,
+      "frequency": "1t",
+      "constancy": 0
+    },
+    {
+      "symbol": "VSPT",
+      "reportedYieldPct": 3.4,
+      "dpaOrdinaryShown": 0.13,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 5
+    },
+    {
+      "symbol": "PAMPA",
+      "reportedYieldPct": 3.4,
+      "dpaOrdinaryShown": 0.26,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 3
+    },
+    {
+      "symbol": "ILC",
+      "reportedYieldPct": 3.3,
+      "dpaOrdinaryShown": 860,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 5
+    },
+    {
+      "symbol": "CFIBTGRE",
+      "reportedYieldPct": 3.3,
+      "dpaOrdinaryShown": 901,
+      "dpaExtraShown": null,
+      "frequency": "1t",
+      "constancy": 0
+    },
+    {
+      "symbol": "CFIFTCLP-E",
+      "reportedYieldPct": 3.2,
+      "dpaOrdinaryShown": 4,
+      "dpaExtraShown": null,
+      "frequency": "1t",
+      "constancy": 0
+    },
+    {
+      "symbol": "SK",
+      "reportedYieldPct": 3.2,
+      "dpaOrdinaryShown": 48,
+      "dpaExtraShown": null,
+      "frequency": "4a",
+      "constancy": 5
+    },
+    {
+      "symbol": "BESALCO",
+      "reportedYieldPct": 3.2,
+      "dpaOrdinaryShown": 39,
+      "dpaExtraShown": null,
+      "frequency": "3a",
+      "constancy": 5
+    },
+    {
+      "symbol": "NUAM",
+      "reportedYieldPct": 3.2,
+      "dpaOrdinaryShown": 250,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 2
+    },
+    {
+      "symbol": "SALMOCAM",
+      "reportedYieldPct": 3.2,
+      "dpaOrdinaryShown": 152,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 2
+    },
+    {
+      "symbol": "RIPLEY",
+      "reportedYieldPct": 3.1,
+      "dpaOrdinaryShown": 13,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 4
+    },
+    {
+      "symbol": "ENELAM",
+      "reportedYieldPct": 3.1,
+      "dpaOrdinaryShown": 3,
+      "dpaExtraShown": null,
+      "frequency": "2a",
+      "constancy": 4
+    },
+    {
+      "symbol": "CFILVFA-L",
+      "reportedYieldPct": 3,
+      "dpaOrdinaryShown": 545,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 4
+    },
+    {
+      "symbol": "TRICOT",
+      "reportedYieldPct": 3,
+      "dpaOrdinaryShown": 18,
+      "dpaExtraShown": null,
+      "frequency": "3a",
+      "constancy": 5
+    },
+    {
+      "symbol": "FORUS",
+      "reportedYieldPct": 3,
+      "dpaOrdinaryShown": 43,
+      "dpaExtraShown": null,
+      "frequency": "2a",
+      "constancy": 5
+    },
+    {
+      "symbol": "CCU",
+      "reportedYieldPct": 3,
+      "dpaOrdinaryShown": 141,
+      "dpaExtraShown": null,
+      "frequency": "2a",
+      "constancy": 5
+    },
+    {
+      "symbol": "AAISA",
+      "reportedYieldPct": 2.9,
+      "dpaOrdinaryShown": 16,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 4
+    },
+    {
+      "symbol": "BANVIDA",
+      "reportedYieldPct": 2.9,
+      "dpaOrdinaryShown": 23,
+      "dpaExtraShown": null,
+      "frequency": "2a",
+      "constancy": 5
+    },
+    {
+      "symbol": "BINT",
+      "reportedYieldPct": 2.9,
+      "dpaOrdinaryShown": 3,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 5
+    },
+    {
+      "symbol": "CUPRUM",
+      "reportedYieldPct": 2.8,
+      "dpaOrdinaryShown": 2,
+      "dpaExtraShown": null,
+      "frequency": "2a",
+      "constancy": 5
+    },
+    {
+      "symbol": "MOLYMET",
+      "reportedYieldPct": 2.8,
+      "dpaOrdinaryShown": 353,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 5
+    },
+    {
+      "symbol": "CFIBTGDEA",
+      "reportedYieldPct": 2.7,
+      "dpaOrdinaryShown": 321,
+      "dpaExtraShown": null,
+      "frequency": "1t",
+      "constancy": 1
+    },
+    {
+      "symbol": "GASCO",
+      "reportedYieldPct": 2.7,
+      "dpaOrdinaryShown": 32,
+      "dpaExtraShown": 27,
+      "frequency": "6a",
+      "constancy": 5
+    },
+    {
+      "symbol": "CFIBCHBLEN",
+      "reportedYieldPct": 2.7,
+      "dpaOrdinaryShown": 557,
+      "dpaExtraShown": null,
+      "frequency": "1t",
+      "constancy": 0
+    },
+    {
+      "symbol": "CFISUDPCAA",
+      "reportedYieldPct": 2.7,
+      "dpaOrdinaryShown": 397,
+      "dpaExtraShown": null,
+      "frequency": "6t",
+      "constancy": 0
+    },
+    {
+      "symbol": "PASUR",
+      "reportedYieldPct": 2.7,
+      "dpaOrdinaryShown": 107,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 5
+    },
+    {
+      "symbol": "CFILVDPU-E",
+      "reportedYieldPct": 2.7,
+      "dpaOrdinaryShown": 44,
+      "dpaExtraShown": null,
+      "frequency": "1t",
+      "constancy": 0
+    },
+    {
+      "symbol": "POTASIOS-B",
+      "reportedYieldPct": 2.6,
+      "dpaOrdinaryShown": 10,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 3
+    },
+    {
+      "symbol": "CFIMCUMI",
+      "reportedYieldPct": 2.6,
+      "dpaOrdinaryShown": 29,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 3
+    },
+    {
+      "symbol": "SALFACORP",
+      "reportedYieldPct": 2.6,
+      "dpaOrdinaryShown": 28,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 5
+    },
+    {
+      "symbol": "CFIMCUMR",
+      "reportedYieldPct": 2.6,
+      "dpaOrdinaryShown": 28,
+      "dpaExtraShown": null,
+      "frequency": "1t",
+      "constancy": 0
+    },
+    {
+      "symbol": "CAMANCHACA",
+      "reportedYieldPct": 2.6,
+      "dpaOrdinaryShown": 3,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 4
+    },
+    {
+      "symbol": "ANTARCHILE",
+      "reportedYieldPct": 2.6,
+      "dpaOrdinaryShown": 192,
+      "dpaExtraShown": null,
+      "frequency": "2a",
+      "constancy": 5
+    },
+    {
+      "symbol": "HIPERMARC",
+      "reportedYieldPct": 2.5,
+      "dpaOrdinaryShown": 0.44,
+      "dpaExtraShown": null,
+      "frequency": "1t",
+      "constancy": 1
+    },
+    {
+      "symbol": "MANQUEHUE",
+      "reportedYieldPct": 2.5,
+      "dpaOrdinaryShown": 2,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 5
+    },
+    {
+      "symbol": "BCI",
+      "reportedYieldPct": 2.5,
+      "dpaOrdinaryShown": 1500,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 5
+    },
+    {
+      "symbol": "CENCOMALLS",
+      "reportedYieldPct": 2.5,
+      "dpaOrdinaryShown": 55,
+      "dpaExtraShown": null,
+      "frequency": "2a",
+      "constancy": 5
+    },
+    {
+      "symbol": "BICE",
+      "reportedYieldPct": 2.5,
+      "dpaOrdinaryShown": 10,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 5
+    },
+    {
+      "symbol": "CFIBCHDCPA",
+      "reportedYieldPct": 2.5,
+      "dpaOrdinaryShown": 29,
+      "dpaExtraShown": null,
+      "frequency": "1t",
+      "constancy": 0
+    },
+    {
+      "symbol": "SCHWAGER",
+      "reportedYieldPct": 2.4,
+      "dpaOrdinaryShown": 0.1,
+      "dpaExtraShown": null,
+      "frequency": "2a",
+      "constancy": 3
+    },
+    {
+      "symbol": "INGEVEC",
+      "reportedYieldPct": 2.4,
+      "dpaOrdinaryShown": 5,
+      "dpaExtraShown": null,
+      "frequency": "1a",
+      "constancy": 5
+    }
+  ],
+  "details": {
+    "QUINENCO": {
+      "source": "https://dividends.zestyfinance.com/acciones/quinenco/",
+      "annualShown": {
+        "2017": 31.92,
+        "2018": 32.7,
+        "2019": 43.41,
+        "2020": 37.9,
+        "2021": 246,
+        "2022": 468,
+        "2023": 638,
+        "2024": 272,
+        "2025": 301,
+        "2026": 409
+      },
+      "close": 4694,
+      "closeDate": "2026-12-24"
+    },
+    "CFINRENTAS": {
+      "source": "https://dividends.zestyfinance.com/acciones/cfinrentas/",
+      "annualShown": {
+        "2017": 948,
+        "2018": 1055,
+        "2019": 838,
+        "2020": 104,
+        "2021": 106,
+        "2022": 113,
+        "2023": 124,
+        "2024": 120,
+        "2025": 124,
+        "2026": 136
+      },
+      "close": 1933,
+      "closeDate": "2026-12-24"
+    },
+    "ZOFRI": {
+      "source": "https://dividends.zestyfinance.com/acciones/zofri/",
+      "annualShown": {
+        "2017": 37.53,
+        "2018": 43.54,
+        "2019": 56.45,
+        "2020": 43.43,
+        "2021": 22.87,
+        "2022": 58.21,
+        "2023": 60.11,
+        "2024": 80.4,
+        "2025": 67.12,
+        "2026": 72.38
+      },
+      "close": 970,
+      "closeDate": "2026-12-24"
+    },
+    "MINERA": {
+      "source": "https://dividends.zestyfinance.com/acciones/minera/",
+      "annualShown": {
+        "2017": 300,
+        "2018": 580,
+        "2019": 1165,
+        "2020": 2498,
+        "2021": 6985,
+        "2022": 1305,
+        "2023": 828,
+        "2024": 1074,
+        "2025": 753,
+        "2026": 1265
+      },
+      "close": 11190,
+      "closeDate": "2026-12-24"
+    },
+    "PROVIDA": {
+      "source": "https://dividends.zestyfinance.com/acciones/provida/",
+      "annualShown": {
+        "2017": 364,
+        "2018": 267,
+        "2019": 273,
+        "2020": 361,
+        "2021": 449,
+        "2022": 243,
+        "2023": 515,
+        "2024": 425,
+        "2025": 371,
+        "2026": 509
+      },
+      "close": 4900,
+      "closeDate": "2026-12-24"
+    },
+    "FROWARD": {
+      "source": "https://dividends.zestyfinance.com/acciones/froward/",
+      "annualShown": {
+        "2017": 35.42,
+        "2018": 40.08,
+        "2019": 44.07,
+        "2020": 54.48,
+        "2021": 33.01,
+        "2022": 24.45,
+        "2023": 25.56,
+        "2024": 26.91,
+        "2025": 52.86,
+        "2026": 48.49
+      },
+      "close": null,
+      "closeDate": null
+    },
+    "AFPCAPITAL": {
+      "source": "https://dividends.zestyfinance.com/acciones/afpcapital/",
+      "annualShown": {
+        "2017": 7.14,
+        "2018": 28.59,
+        "2019": 15.1,
+        "2020": 35.58,
+        "2021": 22.72,
+        "2022": 23.03,
+        "2023": 24.17,
+        "2024": 26.09,
+        "2025": 29.45,
+        "2026": 27.21
+      },
+      "close": null,
+      "closeDate": null
+    },
+    "EMBONOR-A": {
+      "source": "https://dividends.zestyfinance.com/acciones/embonor-a/",
+      "annualShown": {
+        "2017": 57.14,
+        "2018": 59.05,
+        "2019": 85.71,
+        "2020": 49.52,
+        "2021": 134,
+        "2022": 97.14,
+        "2023": 76.19,
+        "2024": 99.05,
+        "2025": 62.86,
+        "2026": 140
+      },
+      "close": null,
+      "closeDate": null
+    },
+    "EMBONOR-B": {
+      "source": "https://dividends.zestyfinance.com/acciones/embonor-b/",
+      "annualShown": {
+        "2017": 60,
+        "2018": 62,
+        "2019": 90,
+        "2020": 52,
+        "2021": 141,
+        "2022": 102,
+        "2023": 80,
+        "2024": 104,
+        "2025": 66,
+        "2026": 147
+      },
+      "close": 1790,
+      "closeDate": "2026-12-24"
+    },
+    "HABITAT": {
+      "source": "https://dividends.zestyfinance.com/acciones/habitat/",
+      "annualShown": {
+        "2017": 59,
+        "2018": 51,
+        "2019": 65,
+        "2020": 30.54,
+        "2021": 150,
+        "2022": 120,
+        "2023": 108,
+        "2024": 115,
+        "2025": 75,
+        "2026": 100
+      },
+      "close": 1300,
+      "closeDate": "2026-12-24"
+    },
+    "PEHUENCHE": {
+      "source": "https://dividends.zestyfinance.com/acciones/pehuenche/",
+      "annualShown": {
+        "2017": 128,
+        "2018": 132,
+        "2019": 153,
+        "2020": 136,
+        "2021": 155,
+        "2022": 204,
+        "2023": 312,
+        "2024": 251,
+        "2025": 235,
+        "2026": 190
+      },
+      "close": 2680,
+      "closeDate": "2026-12-24"
+    },
+    "CFIBTGRCA": {
+      "source": "https://dividends.zestyfinance.com/acciones/cfibtgrca/",
+      "annualShown": {
+        "2017": 1805,
+        "2018": 3205,
+        "2019": 3010,
+        "2020": 3350,
+        "2021": 3800,
+        "2022": 2450,
+        "2023": 2000,
+        "2024": 1900,
+        "2025": 1600,
+        "2026": 1500
+      },
+      "close": 21000,
+      "closeDate": "2026-12-24"
+    },
+    "ENELGXCH": {
+      "source": "https://dividends.zestyfinance.com/acciones/enelgxch/",
+      "annualShown": {
+        "2017": 28.81,
+        "2018": 28.06,
+        "2019": 22.61,
+        "2020": 29.04,
+        "2021": 21.6,
+        "2022": 4.24,
+        "2023": 21.86,
+        "2024": 37,
+        "2025": 55.97,
+        "2026": 41.13
+      },
+      "close": 645,
+      "closeDate": "2026-12-24"
+    },
+    "COLBUN": {
+      "source": "https://dividends.zestyfinance.com/acciones/colbun/",
+      "annualShown": {
+        "2017": 5.98,
+        "2018": 10.68,
+        "2019": 13.96,
+        "2020": 11.05,
+        "2021": 56.42,
+        "2022": 7.69,
+        "2023": 14.71,
+        "2024": 6.97,
+        "2025": 5.54,
+        "2026": 8.83
+      },
+      "close": 150,
+      "closeDate": "2026-12-24"
+    },
+    "AGUAS-A": {
+      "source": "https://dividends.zestyfinance.com/acciones/aguas-a/",
+      "annualShown": {
+        "2017": 22.12,
+        "2018": 22.5,
+        "2019": 21.71,
+        "2020": 17.85,
+        "2021": 17.19,
+        "2022": 12.75,
+        "2023": 14.75,
+        "2024": 14.47,
+        "2025": 21.09,
+        "2026": 17.63
+      },
+      "close": 313,
+      "closeDate": "2026-12-24"
+    },
+    "CHILE": {
+      "source": "https://dividends.zestyfinance.com/acciones/chile/",
+      "annualShown": {
+        "2017": 2.92,
+        "2018": 3.15,
+        "2019": 3.53,
+        "2020": 3.47,
+        "2021": 2.18,
+        "2022": 5.34,
+        "2023": 8.58,
+        "2024": 8.08,
+        "2025": 9.85,
+        "2026": 10
+      },
+      "close": 188,
+      "closeDate": "2026-12-24"
+    },
+    "LIPIGAS": {
+      "source": "https://dividends.zestyfinance.com/acciones/lipigas/",
+      "annualShown": {
+        "2017": 284,
+        "2018": 298,
+        "2019": 302,
+        "2020": 236,
+        "2021": 469,
+        "2022": 238,
+        "2023": 281,
+        "2024": 413,
+        "2025": 502,
+        "2026": 621
+      },
+      "close": 10600,
+      "closeDate": "2026-12-24"
+    },
+    "IAM": {
+      "source": "https://dividends.zestyfinance.com/acciones/iam/",
+      "annualShown": {
+        "2017": 66.66,
+        "2018": 67.75,
+        "2019": 87.27,
+        "2020": 52.26,
+        "2021": 52.32,
+        "2022": 38.03,
+        "2023": 43.28,
+        "2024": 42.86,
+        "2025": 62.75,
+        "2026": 51.61
+      },
+      "close": 890,
+      "closeDate": "2026-12-24"
+    },
+    "ANDINA-B": {
+      "source": "https://dividends.zestyfinance.com/acciones/andina-b/",
+      "annualShown": {
+        "2017": 83.6,
+        "2018": 94.6,
+        "2019": 94.6,
+        "2020": 111,
+        "2021": 118,
+        "2022": 304,
+        "2023": 183,
+        "2024": 174,
+        "2025": 216,
+        "2026": 265
+      },
+      "close": 4793,
+      "closeDate": "2026-12-24"
+    },
+    "VAPORES": {
+      "source": "https://dividends.zestyfinance.com/acciones/vapores/",
+      "annualShown": {
+        "2017": 0,
+        "2018": 0,
+        "2019": 0,
+        "2020": 0,
+        "2021": 9.55,
+        "2022": 22.75,
+        "2023": 25.89,
+        "2024": 20.17,
+        "2025": 10.87,
+        "2026": 8.39
+      },
+      "close": 47.9,
+      "closeDate": "2026-12-24"
+    },
+    "NTGCLGAS": {
+      "source": "https://dividends.zestyfinance.com/acciones/ntgclgas/",
+      "annualShown": {
+        "2017": 27,
+        "2018": 6,
+        "2019": 19,
+        "2020": 33,
+        "2021": 29,
+        "2022": 7,
+        "2023": 29,
+        "2024": 62,
+        "2025": 98,
+        "2026": 82
+      },
+      "close": 738,
+      "closeDate": "2026-12-24"
+    },
+    "QUILICURA": {
+      "source": "https://dividends.zestyfinance.com/acciones/quilicura/",
+      "annualShown": {
+        "2017": 53,
+        "2018": 57,
+        "2019": 71,
+        "2020": 47,
+        "2021": 77,
+        "2022": 74,
+        "2023": 166,
+        "2024": 54,
+        "2025": 19,
+        "2026": 93
+      },
+      "close": null,
+      "closeDate": null
+    }
+  },
+  "primaryCorrections": {
+    "CFINRENTAS": {
+      "source": "https://www.aindependencia.cl/wp-content/uploads/2026/11/CFINRENTAS091126.pdf",
+      "asOf": "2026-11-09",
+      "annual": {
+        "2017": 94.8,
+        "2018": 105.5,
+        "2019": 100,
+        "2020": 104,
+        "2021": 106,
+        "2022": 113,
+        "2023": 124,
+        "2024": 120.45,
+        "2025": 124
+      },
+      "conflictYears": [
+        2017,
+        2018,
+        2019
+      ],
+      "note": "Se privilegia la administradora. Zesty muestra montos diferentes para 2017–2019; no se infiere el motivo. 2026 sigue de Zesty."
+    }
+  },
+  "nav": {
+    "QUINENCO": {
+      "amount": 6187,
+      "date": "2026-09-30",
+      "kind": "NAV estimado del holding (no valor libro contable)",
+      "source": "https://www.quinenco.cl/wp-content/uploads/2026/12/3Q-2026-QUINENCO-CONSOLIDATED.pdf#page=14"
+    },
+    "CFINRENTAS": {
+      "amount": 2195.8,
+      "date": "2026-11-09",
+      "kind": "NAV informado por administradora",
+      "source": "https://www.aindependencia.cl/wp-content/uploads/2026/11/CFINRENTAS091126.pdf"
+    }
+  }
+}
