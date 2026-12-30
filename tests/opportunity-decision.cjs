@@ -1,0 +1,25 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const html=fs.readFileSync('index.html','utf8'),scripts=[...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)].map(m=>m[1]);
+scripts.forEach(s=>new vm.Script(s));
+const s=require('../zesty-ranking.json'),e=require('../opportunity-evidence.json'),day='2026-12-30';
+const ctx={window:{},document:{getElementById:()=>null},URL};
+for(const marker of ['budget ranking v2.7.9','const financials = Object.freeze','Zesty market evidence v2.8.4'])vm.runInNewContext(scripts.find(x=>x.includes(marker)),ctx);
+const a=ctx.window.capitalZestyEvidence,b=ctx.window.capitalBudgetRanking,f=ctx.window.capitalFundamentals;
+assert.equal(a.validateResearch(e,day),e);assert.equal(Object.keys(e.market).length,22);assert.equal(Object.keys(e.profiles).length,4);
+for(const mutate of [x=>x.market.QUINENCO.date='2027-01-01',x=>x.market.QUINENCO.price=-1,x=>x.profiles.HABITAT.sources=['javascript:alert(1)'],x=>x.profiles.CFINRENTAS.metrics.ltv='41.7%']){const x=structuredClone(e);mutate(x);assert.throws(()=>a.validateResearch(x,day))}
+assert.throws(()=>a.validateResearch(e,'2026-12-29'));
+const universe=new Map([['QUINENCO',{symbol:'QUINENCO',sector:'Holding'}],['CFINRENTAS',{symbol:'CFINRENTAS',sector:'Fondos'}],['ZOFRI',{symbol:'ZOFRI',sector:'Industrial'}],['HABITAT',{symbol:'HABITAT',sector:'Finanzas'}]]);
+const deps={universe,budget:b,financials:f.financials,metrics:f.metrics,positions:[{symbol:'ZOFRI',quantity:1000,price:1000,currency:'CLP'},{symbol:'OTHER',quantity:1000,price:10000,currency:'CLP'},{symbol:'USD',quantity:1,price:10000000,currency:'USD'}],research:e};
+const opts={today:day,budget:100000,fee:.1785,target:7,allowStale:false};
+const make=(symbol,o=opts,d=deps)=>a.makeRow(s,s.rows.find(r=>r.symbol===symbol),o,d);
+const q=make('QUINENCO');assert.equal(q.q.price,4723.2);assert.equal(q.q.date,day);assert.equal(q.plan.quantity,21);assert.equal(q.decision.priority,2);assert.equal(q.decision.business.missing,1);assert.equal(q.decision.observation.marketOpen,false);assert.ok(q.decision.spread>.05);assert.ok(q.decision.monthly>0);assert.ok(q.decision.stress<=q.sim);assert.ok(q.postWeight>q.weight);
+const habitat=make('HABITAT');assert.equal(habitat.decision.business.adverse,1);assert.equal(habitat.decision.priority,1);
+const c=make('CFINRENTAS');assert.equal(c.decision.business.checks.find(x=>x.label.includes('LTV')).value,.417);assert.equal(c.decision.business.missing,1);assert.equal(c.decision.priority,1);assert.ok(c.decision.notes.some(n=>n.includes('KPI')));
+const z=make('ZOFRI');assert.equal(z.decision.business.adverse,1);assert.ok(z.coverage>1);assert.equal(z.decision.priority,1);
+const no=make('FROWARD');assert.equal(no.q.price,486);assert.equal(no.q.stale,true);assert.equal(no.plan,null);assert.equal(no.decision.priority,0);
+const future=make('QUINENCO',{...opts,today:'2027-01-10',allowStale:true});assert.ok(future.plan);assert.equal(future.decision.priority,0);
+assert.equal(make('QUINENCO',{...opts,budget:1}).decision.priority,0);
+assert.equal(a.dividendHealth(s,s.rows.find(x=>x.symbol==='CFINRENTAS')).cuts,1);
+const sorted=a.sort(s.rows.map(r=>a.makeRow(s,r,opts,deps)),'priority');assert.equal(sorted[0].symbol,'QUINENCO');assert.ok(sorted.every(r=>r.decision.priority<3));assert.ok(sorted.every(r=>!r.plan||r.plan.total<=opts.budget));
+assert.ok(html.includes('opportunity-evidence.json'));assert.ok(html.includes('Ingreso anual bajo estrés'));assert.ok(!JSON.stringify(e).includes('userUuid'));
+console.log('PASS: 22 market observations, 4 primary profiles, sector checks, stale prices, missing coverage, adverse indicators, stress, cost, priority and privacy.');
