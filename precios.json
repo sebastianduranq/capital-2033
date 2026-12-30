@@ -1,144 +1,144 @@
 {
   "provider": "EODHD",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "quotes": [
     {
       "symbol": "AGUAS-A",
-      "close": 312.0,
-      "date": "2026-12-28",
+      "close": 320.0,
+      "date": "2026-12-29",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "ALMENDRAL",
-      "close": 45.0,
-      "date": "2026-12-28",
+      "close": 43.42,
+      "date": "2026-12-29",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "ANDINA-B",
-      "close": 4844.3999,
-      "date": "2026-12-28",
+      "close": 4840.0,
+      "date": "2026-12-29",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "BCI",
-      "close": 60350.0,
-      "date": "2026-12-28",
+      "close": 61700.0,
+      "date": "2026-12-29",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "BICE",
-      "close": 417.95,
-      "date": "2026-12-28",
+      "close": 415.0,
+      "date": "2026-12-29",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "BSANTANDER",
-      "close": 79.0,
-      "date": "2026-12-28",
+      "close": 79.1,
+      "date": "2026-12-29",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "CAP",
-      "close": 3144.0,
-      "date": "2026-12-28",
+      "close": 3100.1001,
+      "date": "2026-12-29",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "CCU",
-      "close": 4800.0,
-      "date": "2026-12-28",
+      "close": 4749.0,
+      "date": "2026-12-29",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "CENCOMALLS",
-      "close": 2137.0,
-      "date": "2026-12-28",
+      "close": 2140.0,
+      "date": "2026-12-29",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "CENCOSUD",
-      "close": 1530.0,
-      "date": "2026-12-28",
+      "close": 1541.0,
+      "date": "2026-12-29",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "CFINRENTAS",
-      "close": 1950.0,
-      "date": "2026-12-28",
+      "close": 1945.0,
+      "date": "2026-12-29",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "CFMITNIPSA",
-      "close": 4830.0,
-      "date": "2026-12-28",
+      "close": 4850.1001,
+      "date": "2026-12-29",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "CHILE",
-      "close": 189.5,
-      "date": "2026-12-28",
+      "close": 189.2,
+      "date": "2026-12-29",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "CMPC",
-      "close": 876.01,
-      "date": "2026-12-28",
+      "close": 909.0,
+      "date": "2026-12-29",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "COLBUN",
-      "close": 149.94,
-      "date": "2026-12-28",
+      "close": 150.0,
+      "date": "2026-12-29",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "CONCHATORO",
-      "close": 870.0,
-      "date": "2026-12-28",
+      "close": 862.31,
+      "date": "2026-12-29",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "COPEC",
-      "close": 6294.0,
-      "date": "2026-12-28",
+      "close": 6350.0,
+      "date": "2026-12-29",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "ENELAM",
-      "close": 81.5,
-      "date": "2026-12-28",
+      "close": 82.0,
+      "date": "2026-12-29",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "ENELCHILE",
-      "close": 83.5,
-      "date": "2026-12-28",
+      "close": 83.78,
+      "date": "2026-12-29",
       "currency": "CLP",
       "source": "EODHD"
     },
     {
       "symbol": "ENELGXCH",
-      "close": 641.84,
-      "date": "2026-12-28",
+      "close": 639.96,
+      "date": "2026-12-29",
       "currency": "CLP",
       "source": "EODHD"
     },
