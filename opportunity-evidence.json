@@ -1,0 +1,326 @@
+{
+  "schema": "capital2033-research-v1",
+  "accessedAt": "2026-12-30",
+  "marketSource": "Zesty · ficha de mercado CL (MCP), última transacción indicada con fecha de volumen; no cierre oficial confirmado",
+  "market": {
+    "VAPORES": {
+      "price": 48.5,
+      "date": "2026-12-30",
+      "volumeUpdatedAt": "2026-12-30T16:00:00.164Z",
+      "dailyVolume": 5097973,
+      "presencia": true,
+      "marketOpen": false,
+      "bid": 48.48,
+      "ask": 48.5,
+      "askSize": 1493507
+    },
+    "PROVIDA": {
+      "price": 4900,
+      "date": "2026-12-30",
+      "volumeUpdatedAt": "2026-12-30T16:00:00.164Z",
+      "dailyVolume": 366,
+      "presencia": false,
+      "marketOpen": false,
+      "bid": 4850,
+      "ask": 5180,
+      "askSize": 508
+    },
+    "HABITAT": {
+      "price": 1335.1,
+      "date": "2026-12-30",
+      "volumeUpdatedAt": "2026-12-30T16:00:00.164Z",
+      "dailyVolume": 41054,
+      "presencia": true,
+      "marketOpen": false,
+      "bid": 1310,
+      "ask": 1350,
+      "askSize": 2510
+    },
+    "QUILICURA": {
+      "price": 1080,
+      "date": "2026-12-15",
+      "volumeUpdatedAt": "2026-12-15T19:00:00.179Z",
+      "dailyVolume": 213,
+      "presencia": false,
+      "marketOpen": false,
+      "bid": 1082,
+      "ask": null,
+      "askSize": null
+    },
+    "ANDINA-B": {
+      "price": 4880,
+      "date": "2026-12-30",
+      "volumeUpdatedAt": "2026-12-30T16:01:17.516Z",
+      "dailyVolume": 614783,
+      "presencia": true,
+      "marketOpen": false,
+      "bid": 4833.7,
+      "ask": 4929,
+      "askSize": 549
+    },
+    "CHILE": {
+      "price": 189.7,
+      "date": "2026-12-30",
+      "volumeUpdatedAt": "2026-12-30T16:03:21.016Z",
+      "dailyVolume": 24362217,
+      "presencia": true,
+      "marketOpen": false,
+      "bid": 189.54,
+      "ask": 191.12,
+      "askSize": 212687
+    },
+    "NTGCLGAS": {
+      "price": 725,
+      "date": "2026-12-30",
+      "volumeUpdatedAt": "2026-12-30T16:00:00.164Z",
+      "dailyVolume": 12057,
+      "presencia": true,
+      "marketOpen": false,
+      "bid": 724,
+      "ask": 816,
+      "askSize": 16600
+    },
+    "COLBUN": {
+      "price": 151,
+      "date": "2026-12-30",
+      "volumeUpdatedAt": "2026-12-30T16:00:00.164Z",
+      "dailyVolume": 21190611,
+      "presencia": true,
+      "marketOpen": false,
+      "bid": 144,
+      "ask": 155,
+      "askSize": 55000
+    },
+    "IAM": {
+      "price": 905.64,
+      "date": "2026-12-30",
+      "volumeUpdatedAt": "2026-12-30T16:00:00.164Z",
+      "dailyVolume": 421263,
+      "presencia": true,
+      "marketOpen": false,
+      "bid": 875,
+      "ask": 919,
+      "askSize": 2000
+    },
+    "MINERA": {
+      "price": 10969,
+      "date": "2026-12-30",
+      "volumeUpdatedAt": "2026-12-30T16:00:00.164Z",
+      "dailyVolume": 185,
+      "presencia": false,
+      "marketOpen": false,
+      "bid": 10530,
+      "ask": 11500,
+      "askSize": 95
+    },
+    "ENELGXCH": {
+      "price": 643,
+      "date": "2026-12-30",
+      "volumeUpdatedAt": "2026-12-30T16:00:00.164Z",
+      "dailyVolume": 818879,
+      "presencia": true,
+      "marketOpen": false,
+      "bid": 639.96,
+      "ask": 660,
+      "askSize": 105598
+    },
+    "AFPCAPITAL": {
+      "price": 310,
+      "date": "2026-12-30",
+      "volumeUpdatedAt": "2026-12-30T16:00:00.164Z",
+      "dailyVolume": 15,
+      "presencia": false,
+      "marketOpen": false,
+      "bid": 300,
+      "ask": null,
+      "askSize": null
+    },
+    "FROWARD": {
+      "price": 486,
+      "date": "2026-12-22",
+      "volumeUpdatedAt": "2026-12-22T19:00:00.175Z",
+      "dailyVolume": 3423,
+      "presencia": false,
+      "marketOpen": false,
+      "bid": 459,
+      "ask": null,
+      "askSize": null
+    },
+    "QUINENCO": {
+      "price": 4723.2,
+      "date": "2026-12-30",
+      "volumeUpdatedAt": "2026-12-30T16:00:00.164Z",
+      "dailyVolume": 37944,
+      "presencia": true,
+      "marketOpen": false,
+      "bid": 4642,
+      "ask": 5000,
+      "askSize": 164
+    },
+    "LIPIGAS": {
+      "price": 10584,
+      "date": "2026-12-30",
+      "volumeUpdatedAt": "2026-12-30T16:00:00.164Z",
+      "dailyVolume": 1993,
+      "presencia": true,
+      "marketOpen": false,
+      "bid": 10250,
+      "ask": 10998,
+      "askSize": 125
+    },
+    "PEHUENCHE": {
+      "price": 2704,
+      "date": "2026-12-30",
+      "volumeUpdatedAt": "2026-12-30T16:00:00.164Z",
+      "dailyVolume": 441,
+      "presencia": false,
+      "marketOpen": false,
+      "bid": 2600,
+      "ask": 2705,
+      "askSize": 298
+    },
+    "ZOFRI": {
+      "price": 970,
+      "date": "2026-12-30",
+      "volumeUpdatedAt": "2026-12-30T16:00:00.164Z",
+      "dailyVolume": 12652,
+      "presencia": true,
+      "marketOpen": false,
+      "bid": 967,
+      "ask": 970,
+      "askSize": 1919
+    },
+    "EMBONOR-B": {
+      "price": 1820,
+      "date": "2026-12-30",
+      "volumeUpdatedAt": "2026-12-30T16:00:00.164Z",
+      "dailyVolume": 36508,
+      "presencia": true,
+      "marketOpen": false,
+      "bid": 1789,
+      "ask": null,
+      "askSize": null
+    },
+    "EMBONOR-A": {
+      "price": 1595,
+      "date": "2026-12-29",
+      "volumeUpdatedAt": "2026-12-29T19:00:00.178Z",
+      "dailyVolume": 3,
+      "presencia": false,
+      "marketOpen": false,
+      "bid": 1615,
+      "ask": null,
+      "askSize": null
+    },
+    "AGUAS-A": {
+      "price": 320,
+      "date": "2026-12-30",
+      "volumeUpdatedAt": "2026-12-30T16:00:00.164Z",
+      "dailyVolume": 2277974,
+      "presencia": true,
+      "marketOpen": false,
+      "bid": 318,
+      "ask": 322.39,
+      "askSize": 2558
+    },
+    "CFINRENTAS": {
+      "price": 1950,
+      "date": "2026-12-30",
+      "volumeUpdatedAt": "2026-12-30T16:00:00.164Z",
+      "dailyVolume": 116704,
+      "presencia": true,
+      "marketOpen": false,
+      "bid": 1930,
+      "ask": 1990,
+      "askSize": 9005
+    },
+    "CFIBTGRCA": {
+      "price": 21001,
+      "date": "2026-12-29",
+      "volumeUpdatedAt": "2026-12-29T19:00:00.178Z",
+      "dailyVolume": 63,
+      "presencia": true,
+      "marketOpen": false,
+      "bid": 20500,
+      "ask": null,
+      "askSize": null
+    }
+  },
+  "profiles": {
+    "QUINENCO": {
+      "model": "holding",
+      "period": "2026-09-30",
+      "metrics": {
+        "quarterProfitMclp": 248794,
+        "priorQuarterProfitMclp": 215508,
+        "corporateDebtMclp": 1421089,
+        "corporateCashMclp": 1730009,
+        "adjustedNetDebtMclp": -142127,
+        "debtCapitalRatio": 0.129,
+        "fy2025Payout": 1
+      },
+      "sources": [
+        "https://www.quinenco.cl/wp-content/uploads/2026/12/3Q-2026-QUINENCO-CONSOLIDATED.pdf#page=6",
+        "https://www.quinenco.cl/wp-content/uploads/2026/12/3Q-2026-QUINENCO-CONSOLIDATED.pdf#page=13",
+        "https://www.quinenco.cl/quinenco-informa-propuesta-de-dividendo-para-el-ejercicio-2025/"
+      ],
+      "notes": "Resultado atribuible 3T vs 3T; caja y deuda a nivel corporativo, no consolidado bancario. Payout 2025 propuesto por directorio; falta conciliar dividendos de filiales con necesidades de caja y dividendos pagados."
+    },
+    "HABITAT": {
+      "model": "afp",
+      "period": "2026-09-30",
+      "metrics": {
+        "netProfitMclp": 104564.74,
+        "priorNetProfitMclp": 134249.224,
+        "operatingProfitBeforeTaxMclp": 119976,
+        "priorOperatingProfitBeforeTaxMclp": 109190,
+        "availableProfitMclp": 85706.233,
+        "priorAvailableProfitMclp": 63029.689,
+        "reportedRoe": 0.246,
+        "policyPayout": 0.9
+      },
+      "sources": [
+        "https://inversionistas.afphabitat.cl/wp-content/uploads/2026/11/Resultados-Enero-Septiembre-2026_.pdf#page=3",
+        "https://inversionistas.afphabitat.cl/wp-content/uploads/2026/10/202609-EEFF-AFP-Habitat-Final-Reportado.pdf",
+        "https://inversionistas.afphabitat.cl/wp-content/uploads/2026/10/202609-EEFF-AFP-Habitat-Final-Reportado.pdf#page=153"
+      ],
+      "notes": "Acumulado ene-sep, no anualizar. Utilidad disponible excluye ajustes conforme a política; 90% es mínimo de esa base, no payout realizado. Riesgo regulatorio y encaje; falta cobertura anual y endeudamiento comparable."
+    },
+    "CFINRENTAS": {
+      "model": "propertyFund",
+      "period": "2026-09-30",
+      "metrics": {
+        "occupancy": 0.982,
+        "officeOccupancy": 0.924,
+        "ltv": 0.417,
+        "realDebtRate": 0.0336,
+        "priorRealDebtRate": 0.0291,
+        "noiMuf": 1891,
+        "priorNoiMuf": 1840,
+        "cashGenerationMclp": 40243,
+        "bnpMclp": 38990,
+        "dpa12m": 136,
+        "distributionUf": 982365
+      },
+      "sources": [
+        "https://www.aindependencia.cl/wp-content/uploads/2026/12/Presentacion_Resultados_CFINRENTAS_2609_vf.pdf#page=2",
+        "https://www.aindependencia.cl/wp-content/uploads/2026/12/Presentacion_Resultados_CFINRENTAS_2609_vf.pdf#page=7",
+        "https://www.aindependencia.cl/wp-content/uploads/2026/12/Presentacion_Resultados_CFINRENTAS_2609_vf.pdf#page=10",
+        "https://www.aindependencia.cl/wp-content/uploads/2026/12/Presentacion_Resultados_CFINRENTAS_2609_vf.pdf#page=25"
+      ],
+      "notes": "NOI 12M a sep-26 versus cierre 2025; KPI de caja no equivale a flujo operacional IFRS. Distribución total UF y BNP CLP: no calcular cobertura mezclando unidades. Falta cobertura normalizada."
+    },
+    "ZOFRI": {
+      "model": "operating",
+      "period": "2025-12-31",
+      "metrics": {
+        "policyPayout": 1,
+        "fy2025Payout": 0.8
+      },
+      "sources": [
+        "https://cibe.bolsadesantiago.com/Documentos/Noticias/Hechos%20Esenciales/hes_2026040285283.pdf#page=2"
+      ],
+      "notes": "Junta 2026 aprobó repartir 80% de utilidad 2025; política futura 100% condicionada a inversión, caja y crecimiento. EEFF anuales CMF 2025 previos; datos 3T 2026 pendientes."
+    }
+  }
+}
