@@ -1,6 +1,6 @@
 {
   "provider": "EODHD",
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "quotes": [
     {
       "symbol": "AGUAS-A",
@@ -74,7 +74,7 @@
     },
     {
       "symbol": "CFINRENTAS",
-      "close": 1950.0,
+      "close": 2183.5601,
       "date": "2026-12-30",
       "currency": "CLP",
       "source": "EODHD"
